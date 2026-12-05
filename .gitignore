@@ -6,7 +6,9 @@ data/
 broll/*.mp4
 output/*.mp4
 output/*.meta.json
+output/*_upload_kit.md
 output/history.json
+output/voice-samples/
 .venv-paint/
 .venv-tts/
 output/auditions/
