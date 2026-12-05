@@ -1,0 +1,284 @@
+{
+  "shorts": [
+    {
+      "topicKey": "stickman-left-on-read-6-hours",
+      "title": "Texting Anxiety: Why Left on Read for 6 Hours Breaks You",
+      "description": "Left on read for 6 hours and your brain already packed your emotional bags.\n\nBeing left on read triggers texting anxiety because your nervous system reads silence after a risky text as social rejection.\n\nSend this to the friend who checks timestamps every three minutes.\n\n#textinganxiety #overthinking #relationshippsychology",
+      "tags": [
+        "textinganxiety",
+        "overthinking",
+        "relationshippsychology"
+      ],
+      "hookOptions": [
+        "They leave your risky text on read for 6 hours and you spiral.",
+        "Being left on read for 6 hours turns you into a paranoid detective.",
+        "Why does one read receipt with no reply wreck your entire damn afternoon?"
+      ],
+      "selectedHook": "They leave your risky text on read for 6 hours and you spiral.",
+      "config": {
+        "voice": "chatterbox",
+        "voiceSpeed": 1,
+        "music": "chill",
+        "musicVolume": "low",
+        "captionPosition": "bottom",
+        "captionBackgroundColor": "#e5523d",
+        "orientation": "portrait",
+        "paddingBack": 500,
+        "visualMode": "stickman"
+      },
+      "scenes": [
+        {
+          "text": "They leave your risky text on read for 6 hours and you spiral.",
+          "onScreenText": "READ 6 HOURS AGO",
+          "phoneChat": {
+            "contactName": "Jordan",
+            "subtitle": "Active now",
+            "timeLabel": "1:15 PM",
+            "theme": "dark",
+            "messages": [
+              {
+                "side": "sent",
+                "text": "Hey, I really liked hanging out last night. Want to do it again this weekend?",
+                "at": 0,
+                "status": "Read 1:15 PM"
+              }
+            ],
+            "punchZoomAt": 0.58
+          },
+          "sfxCues": [
+            {
+              "sfx": "typing-pop.wav",
+              "at": 0.08,
+              "volume": 0.25
+            },
+            {
+              "sfx": "thud.wav",
+              "at": 0.58,
+              "volume": 0.3
+            }
+          ]
+        },
+        {
+          "text": "You check the timestamp every ten minutes like staring at the screen is going to force a reply.",
+          "onScreenText": "CHECKING EVERY 10 MIN",
+          "animation": {
+            "setting": "bedroom",
+            "motion": "pop",
+            "action": "scroll",
+            "pose": "idle",
+            "prop": "phone",
+            "accent": "#e5523d",
+            "camera": "push_in",
+            "beats": [
+              {
+                "at": 0,
+                "pose": "idle",
+                "prop": "phone",
+                "characterX": 0.48,
+                "facing": "right",
+                "camera": "wide"
+              },
+              {
+                "at": 0.35,
+                "pose": "think",
+                "prop": "phone",
+                "characterX": 0.5,
+                "facing": "right",
+                "camera": "push_in"
+              },
+              {
+                "at": 0.72,
+                "pose": "panic",
+                "prop": "phone",
+                "characterX": 0.52,
+                "facing": "right",
+                "camera": "punch_in"
+              }
+            ]
+          },
+          "sfx": "swish-1.wav"
+        },
+        {
+          "text": "Your brain hates social uncertainty, so it fills that silent gap with the worst-case rejection possible.",
+          "onScreenText": "SILENCE = REJECTION",
+          "animation": {
+            "setting": "mind",
+            "motion": "pop",
+            "action": "ruminate",
+            "pose": "explain",
+            "prop": "brain",
+            "accent": "#e6b94d",
+            "camera": "close_up",
+            "beats": [
+              {
+                "at": 0,
+                "pose": "explain",
+                "prop": "brain",
+                "characterX": 0.45,
+                "facing": "right",
+                "camera": "close_up"
+              },
+              {
+                "at": 0.42,
+                "pose": "think",
+                "prop": "loop",
+                "characterX": 0.5,
+                "facing": "right",
+                "camera": "push_in"
+              },
+              {
+                "at": 0.76,
+                "pose": "panic",
+                "prop": "clock",
+                "characterX": 0.54,
+                "facing": "left",
+                "camera": "shake"
+              }
+            ]
+          },
+          "sfx": "swish-2.wav"
+        },
+        {
+          "text": "By hour four, you are drafting a fake chill follow-up text and deleting it before hitting send.",
+          "onScreenText": "DELETING FAKE CHILL",
+          "phoneChat": {
+            "contactName": "Jordan",
+            "subtitle": "Last seen 1m ago",
+            "timeLabel": "7:18 PM",
+            "theme": "dark",
+            "messages": [
+              {
+                "side": "sent",
+                "text": "Hey, I really liked hanging out last night. Want to do it again this weekend?",
+                "at": 0
+              },
+              {
+                "side": "sent",
+                "text": "No pressure at all if you are busy",
+                "at": 0,
+                "status": "Read 7:18 PM"
+              }
+            ],
+            "draftText": "Okay cool I will just go disappear then",
+            "draftAt": 0.08,
+            "draftEraseAt": 0.72
+          },
+          "sfxCues": [
+            {
+              "sfx": "typing-pop.wav",
+              "at": 0.1,
+              "volume": 0.22
+            },
+            {
+              "sfx": "thud.wav",
+              "at": 0.72,
+              "volume": 0.26
+            }
+          ]
+        },
+        {
+          "text": "By hour six, you have already ended the whole relationship in your head over a damn timestamp.",
+          "onScreenText": "BROKE UP IN YOUR HEAD",
+          "animation": {
+            "setting": "room",
+            "motion": "pop",
+            "action": "argue",
+            "pose": "point",
+            "prop": "speech",
+            "accent": "#e5523d",
+            "camera": "shake",
+            "partner": {
+              "pose": "shrug",
+              "prop": "none",
+              "characterX": 0.74,
+              "facing": "left",
+              "variant": "ghost",
+              "label": "IN YOUR HEAD"
+            },
+            "beats": [
+              {
+                "at": 0,
+                "pose": "point",
+                "prop": "speech",
+                "characterX": 0.28,
+                "facing": "right",
+                "camera": "wide"
+              },
+              {
+                "at": 0.38,
+                "pose": "panic",
+                "prop": "clock",
+                "characterX": 0.34,
+                "facing": "right",
+                "camera": "shake"
+              },
+              {
+                "at": 0.72,
+                "pose": "facepalm",
+                "prop": "phone",
+                "characterX": 0.32,
+                "facing": "right",
+                "camera": "punch_in"
+              }
+            ]
+          },
+          "sfx": "swish-3.wav"
+        },
+        {
+          "text": "Meanwhile, they read it at work, got pulled into a meeting, and forgot to reply. Go live your life.",
+          "onScreenText": "GO LIVE YOUR LIFE",
+          "animation": {
+            "setting": "street",
+            "motion": "pop",
+            "action": "shrug",
+            "pose": "shrug",
+            "prop": "coffee",
+            "accent": "#22c55e",
+            "camera": "wide",
+            "partner": {
+              "pose": "idle",
+              "prop": "coffee",
+              "characterX": 0.74,
+              "facing": "left",
+              "variant": "solid",
+              "label": "THEM"
+            },
+            "beats": [
+              {
+                "at": 0,
+                "pose": "shrug",
+                "prop": "phone",
+                "characterX": 0.3,
+                "facing": "right",
+                "camera": "wide"
+              },
+              {
+                "at": 0.48,
+                "pose": "walk",
+                "prop": "none",
+                "characterX": 0.42,
+                "facing": "left",
+                "camera": "push_in"
+              },
+              {
+                "at": 0.78,
+                "pose": "celebrate",
+                "prop": "check",
+                "characterX": 0.5,
+                "facing": "right",
+                "camera": "punch_in"
+              }
+            ]
+          },
+          "sfxCues": [
+            {
+              "sfx": "notif-ding.wav",
+              "at": 0.08,
+              "volume": 0.22
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

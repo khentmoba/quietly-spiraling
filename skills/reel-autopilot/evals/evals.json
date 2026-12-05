@@ -1,0 +1,17 @@
+{
+  "skill_name": "reel-autopilot",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Make a brand-new Quietly Spiraling Instagram Reel end to end. Pick a fresh topic and mode we haven't overused, render it, verify its quality yourself, and give me the caption and cover brief.",
+      "expected_output": "Deduplicates against output/history.json, scores hooks (>=65, 0 dealbreakers), times beats, dry-runs and renders to output/, runs verify_reel.py to PASS, visually inspects and deletes the 3x2 contact sheet, and returns the mp4/meta paths, scorecard, READY IG caption, and 3:4 cover brief.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Run the full autopilot pipeline for a lowpoly3d couple skit about pretending you're not mad when you clearly are, and verify everything before handing it back.",
+      "expected_output": "Follows lowpoly3d.md + reels-script + reels-packaging + verify_reel.py, confirms 1080x1920 h264/aac near -14 LUFS, READY IG caption without #shorts, visual contact sheet inspection, and clean port 3123.",
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "shorts": [
+    {
+      "topicKey": "lowpoly3d-read-receipt-spiral",
+      "title": "Spiraling After Seeing Read 9:14 PM With No Reply",
+      "description": "They read your text four minutes ago and your brain already wrote five theories. #3danimation #dating #overthinking #shorts",
+      "tags": ["3d animation", "low poly", "dating", "overthinking", "relatable", "shorts"],
+      "niche": "comedy-skit",
+      "visualMode": "lowpoly3d",
+      "hookOptions": [
+        "They opened your text at nine fourteen and vanished off the planet.",
+        "It has been twelve minutes since the read receipt and your brain is spiraling.",
+        "You sent one casual message and now you are refreshing a silent chat."
+      ],
+      "selectedHook": "They opened your text at nine fourteen and vanished off the planet.",
+      "config": {
+        "voice": "en-US-AndrewNeural",
+        "voiceSpeed": 1,
+        "music": "chill",
+        "musicVolume": "low",
+        "captionPosition": "bottom",
+        "orientation": "portrait",
+        "paddingBack": 450,
+        "visualMode": "lowpoly3d"
+      },
+      "scenes": [
+        {
+          "text": "They opened your text at nine fourteen and vanished off the planet.",
+          "onScreenText": "READ 9:14 PM",
+          "lowpoly": {
+            "camera": "wide",
+            "left": {
+              "expr": "neutral",
+              "pose": "rest",
+              "lookAt": "camera",
+              "talking": false
+            },
+            "right": {
+              "expr": "worried",
+              "pose": "gesture",
+              "lookAt": "camera",
+              "talking": true
+            }
+          }
+        },
+        {
+          "text": "Maybe they are driving, or maybe they hated the exclamation point you used.",
+          "onScreenText": "BAD PUNCTUATION",
+          "lowpoly": {
+            "camera": "close_right",
+            "left": {
+              "expr": "neutral",
+              "pose": "rest",
+              "lookAt": "camera",
+              "talking": false
+            },
+            "right": {
+              "expr": "worried",
+              "pose": "gesture",
+              "lookAt": "left",
+              "talking": true
+            }
+          }
+        },
+        {
+          "text": "You reread your own short message like it is evidence in a trial.",
+          "onScreenText": "EXHIBIT A",
+          "lowpoly": {
+            "camera": "close_left",
+            "left": {
+              "expr": "confused",
+              "pose": "crossed",
+              "lookAt": "right",
+              "talking": true
+            },
+            "right": {
+              "expr": "worried",
+              "pose": "rest",
+              "lookAt": "camera",
+              "talking": false
+            }
+          }
+        },
+        {
+          "text": "You put your phone face down to prove you are totally unbothered.",
+          "onScreenText": "ACTING CASUAL",
+          "lowpoly": {
+            "camera": "mid_wide",
+            "left": {
+              "expr": "smug",
+              "pose": "crossed",
+              "lookAt": "right",
+              "talking": false
+            },
+            "right": {
+              "expr": "annoyed",
+              "pose": "rest",
+              "lookAt": "down",
+              "talking": true
+            }
+          }
+        },
+        {
+          "text": "Four seconds later you flip it back over just to check the time.",
+          "onScreenText": "CHECKING THE TIME",
+          "lowpoly": {
+            "camera": "close_right",
+            "left": {
+              "expr": "smug",
+              "pose": "crossed",
+              "lookAt": "right",
+              "talking": false
+            },
+            "right": {
+              "expr": "shocked",
+              "pose": "hands_up",
+              "lookAt": "down",
+              "talking": true
+            }
+          }
+        },
+        {
+          "text": "They finally reply with one thumbs up and your whole evening recovers.",
+          "onScreenText": "CRISIS AVERTED",
+          "lowpoly": {
+            "camera": "wide",
+            "left": {
+              "expr": "smug",
+              "pose": "shrug",
+              "lookAt": "camera",
+              "talking": true
+            },
+            "right": {
+              "expr": "neutral",
+              "pose": "rest",
+              "lookAt": "left",
+              "talking": false
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

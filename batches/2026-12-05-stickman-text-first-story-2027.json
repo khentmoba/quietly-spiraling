@@ -1,0 +1,403 @@
+{
+  "shorts": [
+    {
+      "topicKey": "stickman-text-first-story-2027",
+      "title": "Text First: The Taco Date That Became Three Drafts",
+      "description": "Text first after a taco date, and suddenly hey needs three drafts.\n\nOverthinking makes a blank chat feel like a risk, but Tinder's Year in Swipe 2026 reports that seventy percent of singles prefer someone who texts first.\n\nSend this to the friend who has rewritten hey more times than they have sent it.\n\n#textinganxiety #overthinking #datingpsychology",
+      "tags": [
+        "textinganxiety",
+        "overthinking",
+        "datingpsychology"
+      ],
+      "visualMode": "stickman",
+      "hookOptions": [
+        "First date Saturday, taco place, she says text me when you get home.",
+        "First taco date Saturday, and she says text me when you get home.",
+        "First date at a taco place, she says text me when you get home."
+      ],
+      "selectedHook": "First date Saturday, taco place. She says text me when you get home.",
+      "durationTargetSec": 60.0,
+      "config": {
+        "voice": "am_michael",
+        "voiceSpeed": 1.04,
+        "music": "chill",
+        "musicVolume": "low",
+        "captionPosition": "bottom",
+        "captionBackgroundColor": "#e5523d",
+        "orientation": "portrait",
+        "paddingBack": 500,
+        "visualMode": "stickman"
+      },
+      "scenes": [
+        {
+          "text": "First date Saturday, taco place. She says text me when you get home.",
+          "onScreenText": "TACO PLACE, SATURDAY",
+          "animation": {
+            "setting": "street",
+            "motion": "pop",
+            "action": "explain",
+            "pose": "idle",
+            "prop": "none",
+            "accent": "#e5523d",
+            "camera": "wide",
+            "partner": {
+              "pose": "idle",
+              "prop": "none",
+              "characterX": 0.74,
+              "facing": "left",
+              "variant": "solid",
+              "label": "SAM"
+            },
+            "beats": [
+              {
+                "at": 0,
+                "pose": "idle",
+                "prop": "none",
+                "characterX": 0.3,
+                "facing": "right",
+                "camera": "wide"
+              },
+              {
+                "at": 0.28,
+                "pose": "explain",
+                "prop": "speech",
+                "characterX": 0.34,
+                "facing": "right",
+                "camera": "push_in"
+              },
+              {
+                "at": 0.58,
+                "pose": "point",
+                "prop": "phone",
+                "characterX": 0.42,
+                "facing": "right",
+                "camera": "close_up"
+              },
+              {
+                "at": 0.82,
+                "pose": "shrug",
+                "prop": "phone",
+                "characterX": 0.5,
+                "facing": "left",
+                "camera": "punch_in"
+              }
+            ]
+          },
+          "sfx": "swish-1.wav"
+        },
+        {
+          "text": "Sunday, twelve eleven at night, you are staring at the open chat, wanting to text first again but not look too eager.",
+          "onScreenText": "12:11 AM, NO REPLY",
+          "phoneChat": {
+            "contactName": "Sam",
+            "subtitle": "Active now",
+            "timeLabel": "12:11 AM",
+            "theme": "dark",
+            "messages": [
+              {
+                "side": "sent",
+                "text": "Made it home. Taco place was a good call.",
+                "at": 0,
+                "status": "Read 11:46 PM"
+              }
+            ],
+            "punchZoomAt": 0.58
+          },
+          "sfxCues": [
+            {
+              "sfx": "thud.wav",
+              "at": 0.58,
+              "volume": 0.24
+            }
+          ]
+        },
+        {
+          "text": "You open the chat, type hey, delete it, type a longer version, then try a taco joke and delete that too.",
+          "onScreenText": "THREE DRAFTS, ZERO SENT",
+          "phoneChat": {
+            "contactName": "Sam",
+            "subtitle": "Active now",
+            "timeLabel": "12:12 AM",
+            "theme": "dark",
+            "messages": [
+              {
+                "side": "sent",
+                "text": "Made it home. Taco place was a good call.",
+                "at": 0,
+                "status": "Read 11:46 PM"
+              }
+            ],
+            "drafts": [
+              {
+                "text": "hey",
+                "at": 0.04,
+                "eraseAt": 0.26
+              },
+              {
+                "text": "hey, I had a good time",
+                "at": 0.3,
+                "eraseAt": 0.55
+              },
+              {
+                "text": "hey, that taco place was serious",
+                "at": 0.59,
+                "eraseAt": 0.84
+              }
+            ],
+            "punchZoomAt": 0.7
+          },
+          "sfxCues": [
+            {
+              "sfx": "typing-pop.wav",
+              "at": 0.08,
+              "volume": 0.22
+            },
+            {
+              "sfx": "thud.wav",
+              "at": 0.7,
+              "volume": 0.26
+            }
+          ]
+        },
+        {
+          "text": "Across town, Sam opens the same chat, sees your message, types hey, deletes it, then tries a safer version.",
+          "onScreenText": "SAM IS DOING IT",
+          "phoneChat": {
+            "contactName": "You",
+            "subtitle": "Sam's phone",
+            "timeLabel": "12:12 AM",
+            "theme": "dark",
+            "messages": [
+              {
+                "side": "received",
+                "text": "Made it home. Taco place was a good call.",
+                "at": 0
+              }
+            ],
+            "drafts": [
+              {
+                "text": "hey",
+                "at": 0.04,
+                "eraseAt": 0.34
+              },
+              {
+                "text": "hey, I had a good time too",
+                "at": 0.38,
+                "eraseAt": 0.7
+              }
+            ],
+            "punchZoomAt": 0.7
+          },
+          "sfxCues": [
+            {
+              "sfx": "typing-pop.wav",
+              "at": 0.08,
+              "volume": 0.22
+            },
+            {
+              "sfx": "thud.wav",
+              "at": 0.7,
+              "volume": 0.26
+            }
+          ]
+        },
+        {
+          "text": "You send the draft to the group chat. Four people reply with four ways to say just send it. Nobody agrees on wording, but everyone votes.",
+          "onScreenText": "FOUR VOTES, ONE ANSWER",
+          "animation": {
+            "setting": "room",
+            "motion": "pop",
+            "action": "argue",
+            "pose": "point",
+            "prop": "speech",
+            "accent": "#e5523d",
+            "camera": "shake",
+            "partner": {
+              "pose": "shrug",
+              "prop": "none",
+              "characterX": 0.74,
+              "facing": "left",
+              "variant": "ghost",
+              "label": "GROUP CHAT"
+            },
+            "beats": [
+              {
+                "at": 0,
+                "pose": "walk",
+                "prop": "speech",
+                "characterX": 0.22,
+                "facing": "right",
+                "camera": "wide"
+              },
+              {
+                "at": 0.26,
+                "pose": "point",
+                "prop": "speech",
+                "characterX": 0.34,
+                "facing": "right",
+                "camera": "push_in"
+              },
+              {
+                "at": 0.56,
+                "pose": "panic",
+                "prop": "speech",
+                "characterX": 0.44,
+                "facing": "right",
+                "camera": "shake"
+              },
+              {
+                "at": 0.8,
+                "pose": "facepalm",
+                "prop": "none",
+                "characterX": 0.3,
+                "facing": "right",
+                "camera": "punch_in"
+              }
+            ]
+          },
+          "sfx": "swish-3.wav"
+        },
+        {
+          "text": "You make a list of why you should wait. The downside is looking too eager. The upside is you like Sam and want to see her again.",
+          "onScreenText": "LIST SAYS EAGER",
+          "animation": {
+            "setting": "room",
+            "motion": "pop",
+            "action": "explain",
+            "pose": "explain",
+            "prop": "check",
+            "accent": "#e6b94d",
+            "camera": "push_in",
+            "beats": [
+              {
+                "at": 0,
+                "pose": "explain",
+                "prop": "check",
+                "characterX": 0.3,
+                "facing": "right",
+                "camera": "wide"
+              },
+              {
+                "at": 0.3,
+                "pose": "point",
+                "prop": "question",
+                "characterX": 0.44,
+                "facing": "right",
+                "camera": "push_in"
+              },
+              {
+                "at": 0.58,
+                "pose": "think",
+                "prop": "check",
+                "characterX": 0.5,
+                "facing": "left",
+                "camera": "close_up"
+              },
+              {
+                "at": 0.82,
+                "pose": "facepalm",
+                "prop": "check",
+                "characterX": 0.46,
+                "facing": "right",
+                "camera": "punch_in"
+              }
+            ]
+          },
+          "sfx": "swish-2.wav"
+        },
+        {
+          "text": "Tinder's Year in Swipe 2026 reports seventy percent of singles prefer someone who texts first. Sam is probably doing the same thing.",
+          "onScreenText": "70% PREFER TEXT FIRST",
+          "animation": {
+            "setting": "bedroom",
+            "motion": "pop",
+            "action": "scroll",
+            "pose": "think",
+            "prop": "phone",
+            "accent": "#e6b94d",
+            "camera": "wide",
+            "partner": {
+              "pose": "think",
+              "prop": "phone",
+              "characterX": 0.76,
+              "facing": "left",
+              "variant": "solid",
+              "label": "SAM"
+            },
+            "beats": [
+              {
+                "at": 0,
+                "pose": "think",
+                "prop": "phone",
+                "characterX": 0.28,
+                "facing": "right",
+                "camera": "wide"
+              },
+              {
+                "at": 0.3,
+                "pose": "think",
+                "prop": "phone",
+                "characterX": 0.38,
+                "facing": "right",
+                "camera": "push_in"
+              },
+              {
+                "at": 0.58,
+                "pose": "facepalm",
+                "prop": "phone",
+                "characterX": 0.44,
+                "facing": "left",
+                "camera": "close_up"
+              },
+              {
+                "at": 0.82,
+                "pose": "explain",
+                "prop": "phone",
+                "characterX": 0.5,
+                "facing": "right",
+                "camera": "punch_in"
+              }
+            ]
+          },
+          "sfx": "swish-3.wav"
+        },
+        {
+          "text": "You send hey. Sam replies instantly. She was literally about to text you. The sign was never coming. The text was.",
+          "onScreenText": "THE TEXT WAS",
+          "phoneChat": {
+            "contactName": "Sam",
+            "subtitle": "Active now",
+            "timeLabel": "12:14 AM",
+            "theme": "dark",
+            "messages": [
+              {
+                "side": "sent",
+                "text": "hey",
+                "at": 0.35,
+                "status": "Delivered"
+              },
+              {
+                "side": "received",
+                "text": "I was literally about to text you.",
+                "at": 0.55
+              }
+            ],
+            "punchZoomAt": 0.55
+          },
+          "sfxCues": [
+            {
+              "sfx": "typing-pop.wav",
+              "at": 0.3,
+              "volume": 0.24
+            },
+            {
+              "sfx": "notif-ding.wav",
+              "at": 0.55,
+              "volume": 0.26
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

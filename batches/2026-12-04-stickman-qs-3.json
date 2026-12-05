@@ -1,0 +1,171 @@
+{
+  "niche": "psychology",
+  "shorts": [
+    {
+      "topicKey": "stickman-people-pleasing-respect",
+      "title": "Why Saying Yes to Everything Backfires",
+      "description": "Saying yes when you're exhausted doesn't build trust—it quietly teaches people your boundaries are optional. #psychology #peoplepleasing #boundaries #shorts",
+      "tags": ["psychology", "peoplepleasing", "boundaries", "overthinking", "shorts"],
+      "niche": "psychology",
+      "visualMode": "stickman",
+      "hookOptions": [
+        "Why does saying yes to everything make people respect you less?",
+        "You think saying yes makes them like you. It actually lowers trust.",
+        "Every fake yes you give quietly teaches people to ignore your boundaries."
+      ],
+      "selectedHook": "Why does saying yes to everything make people respect you less?",
+      "config": {
+        "voice": "en-US-AndrewMultilingualNeural",
+        "voiceSpeed": 1,
+        "music": "chill",
+        "musicVolume": "low",
+        "captionPosition": "bottom",
+        "captionBackgroundColor": "#171717",
+        "orientation": "portrait",
+        "paddingBack": 550,
+        "visualMode": "stickman"
+      },
+      "scenes": [
+        {
+          "text": "Why does saying yes to everything make people respect you less?",
+          "delivery": "hook",
+          "onScreenText": "ALWAYS YES = LESS RESPECT",
+          "animation": {
+            "pose": "panic",
+            "prop": "speech",
+            "accent": "#e5523d",
+            "motion": "draw",
+            "action": "argue",
+            "setting": "room",
+            "facing": "right",
+            "characterX": 0.36,
+            "partner": {
+              "pose": "point",
+              "characterX": 0.72,
+              "facing": "left",
+              "variant": "ghost",
+              "label": "THEM"
+            },
+            "beats": [
+              { "at": 0, "pose": "panic", "prop": "speech", "characterX": 0.36 },
+              { "at": 0.45, "pose": "shrug", "prop": "speech", "characterX": 0.4 },
+              { "at": 0.78, "pose": "facepalm", "prop": "none", "characterX": 0.38 }
+            ]
+          }
+        },
+        {
+          "text": "You're exhausted, your plate is full, yet you still smile and agree anyway.",
+          "delivery": "warm",
+          "onScreenText": "EXHAUSTED, STILL AGREEING",
+          "animation": {
+            "pose": "walk",
+            "prop": "clock",
+            "accent": "#e6b94d",
+            "motion": "draw",
+            "action": "ruminate",
+            "setting": "room",
+            "facing": "right",
+            "characterX": 0.36,
+            "partner": {
+              "pose": "idle",
+              "characterX": 0.72,
+              "facing": "left",
+              "variant": "ghost",
+              "label": "THEM"
+            },
+            "beats": [
+              { "at": 0, "pose": "walk", "prop": "clock", "characterX": 0.36 },
+              { "at": 0.55, "pose": "facepalm", "prop": "clock", "characterX": 0.42 }
+            ]
+          }
+        },
+        {
+          "text": "Here's the catch: when every request gets a yes, nobody knows what you actually mean.",
+          "delivery": "serious",
+          "onScreenText": "NO NO MEANS NO SIGNAL",
+          "animation": {
+            "pose": "explain",
+            "prop": "brain",
+            "accent": "#2f6f9d",
+            "motion": "draw",
+            "action": "explain",
+            "setting": "mind",
+            "facing": "right",
+            "characterX": 0.38,
+            "beats": [
+              { "at": 0, "pose": "explain", "prop": "brain", "characterX": 0.38 },
+              { "at": 0.48, "pose": "point", "prop": "brain", "characterX": 0.44 },
+              { "at": 0.78, "pose": "think", "prop": "speech", "characterX": 0.4 }
+            ]
+          }
+        },
+        {
+          "text": "Without a boundary, your generosity stops looking kind and starts looking automatic.",
+          "delivery": "serious",
+          "onScreenText": "KINDNESS OR AUTOPILOT?",
+          "animation": {
+            "pose": "think",
+            "prop": "loop",
+            "accent": "#e5523d",
+            "motion": "draw",
+            "action": "ruminate",
+            "setting": "mind",
+            "facing": "right",
+            "characterX": 0.38,
+            "beats": [
+              { "at": 0, "pose": "think", "prop": "loop", "characterX": 0.38 },
+              { "at": 0.5, "pose": "walk", "prop": "loop", "characterX": 0.48 },
+              { "at": 0.8, "pose": "shrug", "prop": "loop", "characterX": 0.42 }
+            ]
+          }
+        },
+        {
+          "text": "A calm no doesn't ruin the relationship—it proves your yes actually has weight.",
+          "delivery": "punch",
+          "onScreenText": "NO GIVES YES WEIGHT",
+          "animation": {
+            "pose": "explain",
+            "prop": "speech",
+            "accent": "#3c8b5a",
+            "motion": "draw",
+            "action": "drop",
+            "setting": "room",
+            "facing": "right",
+            "characterX": 0.38,
+            "partner": {
+              "pose": "idle",
+              "characterX": 0.72,
+              "facing": "left",
+              "variant": "ghost",
+              "label": "THEM"
+            },
+            "beats": [
+              { "at": 0, "pose": "explain", "prop": "speech", "characterX": 0.38 },
+              { "at": 0.52, "pose": "point", "prop": "speech", "characterX": 0.44 },
+              { "at": 0.8, "pose": "celebrate", "prop": "none", "characterX": 0.46 }
+            ]
+          }
+        },
+        {
+          "text": "Next time you want to say no, pause—don't trade your peace to stay likable.",
+          "delivery": "warm",
+          "onScreenText": "DON'T TRADE YOUR PEACE",
+          "animation": {
+            "pose": "shrug",
+            "prop": "none",
+            "accent": "#e6b94d",
+            "motion": "loop",
+            "action": "shrug",
+            "setting": "room",
+            "facing": "right",
+            "characterX": 0.42,
+            "beats": [
+              { "at": 0, "pose": "shrug", "prop": "none", "characterX": 0.42 },
+              { "at": 0.6, "pose": "celebrate", "prop": "none", "characterX": 0.46 }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

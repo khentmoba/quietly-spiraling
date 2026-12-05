@@ -1,0 +1,180 @@
+{
+  "niche": "psychology",
+  "shorts": [
+    {
+      "topicKey": "over-apologizing-trust-trap",
+      "title": "Why Saying 'I'm Sorry' Too Much Lowers Trust",
+      "description": "Over-apologizing signals guilt even when you did nothing wrong. Swap 'I'm sorry' for 'thank you' to build instant trust. #psychology #communication #mindset #shorts",
+      "tags": ["psychology", "communication", "confidence", "shorts"],
+      "niche": "psychology",
+      "visualMode": "stickman",
+      "hookOptions": [
+        "Over-apologizing doesn't make you polite, it quietly makes people trust you less.",
+        "Say 'I'm sorry' one more time, and watch how people treat you.",
+        "There is a weird reason constant apologies make you look less reliable."
+      ],
+      "selectedHook": "Over-apologizing doesn't make you polite, it quietly makes people trust you less.",
+      "config": {
+        "voice": "en-US-BrianMultilingualNeural",
+        "voiceSpeed": 1,
+        "music": "chill",
+        "musicVolume": "low",
+        "captionPosition": "bottom",
+        "captionBackgroundColor": "#171717",
+        "orientation": "portrait",
+        "paddingBack": 550,
+        "visualMode": "stickman"
+      },
+      "scenes": [
+        {
+          "text": "Over-apologizing doesn't make you polite... it quietly makes people trust you less.",
+          "delivery": "hook",
+          "onScreenText": "SORRY = LESS TRUST",
+          "animation": {
+            "pose": "facepalm",
+            "prop": "speech",
+            "accent": "#e5523d",
+            "motion": "draw",
+            "action": "panic",
+            "setting": "street",
+            "facing": "right",
+            "characterX": 0.36,
+            "partner": {
+              "pose": "shrug",
+              "characterX": 0.72,
+              "facing": "left",
+              "variant": "ghost",
+              "label": "THEM"
+            },
+            "beats": [
+              { "at": 0, "pose": "facepalm", "prop": "speech", "characterX": 0.36 },
+              { "at": 0.45, "pose": "shrug", "prop": "speech", "characterX": 0.4 },
+              { "at": 0.78, "pose": "panic", "prop": "question", "characterX": 0.38 }
+            ]
+          }
+        },
+        {
+          "text": "Sorry I'm late. Sorry to bother you. Sorry for asking a simple question.",
+          "delivery": "punch",
+          "onScreenText": "SORRY FOR EXISTING",
+          "animation": {
+            "pose": "shrug",
+            "prop": "social",
+            "accent": "#2f6f9d",
+            "motion": "draw",
+            "action": "shrug",
+            "setting": "room",
+            "facing": "right",
+            "characterX": 0.34,
+            "partner": {
+              "pose": "think",
+              "characterX": 0.72,
+              "facing": "left",
+              "variant": "ghost",
+              "label": "THEM"
+            },
+            "beats": [
+              { "at": 0, "pose": "shrug", "prop": "clock", "characterX": 0.34 },
+              { "at": 0.42, "pose": "explain", "prop": "speech", "characterX": 0.38 },
+              { "at": 0.76, "pose": "shrug", "prop": "social", "characterX": 0.4 }
+            ]
+          }
+        },
+        {
+          "text": "When you apologize for things you didn't break, your brain signals guilt, and others read it as incompetence.",
+          "delivery": "serious",
+          "onScreenText": "GUILT READS AS WEAKNESS",
+          "animation": {
+            "pose": "explain",
+            "prop": "brain",
+            "accent": "#e6b94d",
+            "motion": "draw",
+            "action": "explain",
+            "setting": "mind",
+            "facing": "right",
+            "characterX": 0.38,
+            "beats": [
+              { "at": 0, "pose": "think", "prop": "brain", "characterX": 0.36 },
+              { "at": 0.48, "pose": "explain", "prop": "brain", "characterX": 0.4 },
+              { "at": 0.8, "pose": "point", "prop": "question", "characterX": 0.44 }
+            ]
+          }
+        },
+        {
+          "text": "Flip the script. Swap 'sorry I'm late' for 'thank you for waiting.'",
+          "delivery": "punch",
+          "onScreenText": "SORRY -> THANK YOU",
+          "animation": {
+            "pose": "point",
+            "prop": "arrow",
+            "accent": "#2f6f9d",
+            "motion": "draw",
+            "action": "explain",
+            "setting": "room",
+            "facing": "right",
+            "characterX": 0.36,
+            "partner": {
+              "pose": "explain",
+              "characterX": 0.72,
+              "facing": "left",
+              "variant": "ghost",
+              "label": "THEM"
+            },
+            "beats": [
+              { "at": 0, "pose": "point", "prop": "arrow", "characterX": 0.36 },
+              { "at": 0.5, "pose": "explain", "prop": "speech", "characterX": 0.4 },
+              { "at": 0.8, "pose": "point", "prop": "check", "characterX": 0.44 }
+            ]
+          }
+        },
+        {
+          "text": "You shift the spotlight from your mistake to their patience, and suddenly you sound confident and in control.",
+          "delivery": "serious",
+          "onScreenText": "CONFIDENT. IN CONTROL.",
+          "animation": {
+            "pose": "celebrate",
+            "prop": "check",
+            "accent": "#3c8b5a",
+            "motion": "draw",
+            "action": "celebrate",
+            "setting": "room",
+            "facing": "right",
+            "characterX": 0.42,
+            "beats": [
+              { "at": 0, "pose": "explain", "prop": "check", "characterX": 0.38 },
+              { "at": 0.45, "pose": "point", "prop": "heart", "characterX": 0.42 },
+              { "at": 0.78, "pose": "celebrate", "prop": "check", "characterX": 0.46 }
+            ]
+          }
+        },
+        {
+          "text": "Save your apologies for real mistakes, because when everything is an apology...",
+          "delivery": "hook",
+          "onScreenText": "SAVE YOUR APOLOGIES",
+          "animation": {
+            "pose": "explain",
+            "prop": "loop",
+            "accent": "#e5523d",
+            "motion": "loop",
+            "action": "loop",
+            "setting": "street",
+            "facing": "right",
+            "characterX": 0.4,
+            "partner": {
+              "pose": "idle",
+              "characterX": 0.72,
+              "facing": "left",
+              "variant": "ghost",
+              "label": "THEM"
+            },
+            "beats": [
+              { "at": 0, "pose": "explain", "prop": "loop", "characterX": 0.4 },
+              { "at": 0.5, "pose": "point", "prop": "speech", "characterX": 0.44 },
+              { "at": 0.8, "pose": "shrug", "prop": "loop", "characterX": 0.42 }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

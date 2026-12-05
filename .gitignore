@@ -1,0 +1,23 @@
+node_modules
+dist
+.DS_Store
+.env
+data/
+broll/*.mp4
+output/*.mp4
+output/*.meta.json
+output/history.json
+.venv-paint/
+.venv-tts/
+output/auditions/
+data/paint-art/
+data/ai-video/
+data/chatterbox-tts/
+
+# Python
+__pycache__/
+*.pyc
+
+# Local scratch downloads (reference thumbnails / auto-captions)
+thumb_*.webp
+tmp_*.vtt

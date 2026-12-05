@@ -1,0 +1,71 @@
+{
+  "shorts": [
+    {
+      "topicKey": "paint-explainer-2am-courtroom",
+      "title": "Every Stage of a 2 A.M. Imaginary Argument Explained",
+      "description": "Your brain really opens a full courtroom at 2 a.m. over a conversation from 2019. #paintexplainer #animation #overthinking #shorts",
+      "tags": [
+        "paint explainer",
+        "stickman",
+        "overthinking",
+        "comedy",
+        "shorts"
+      ],
+      "niche": "comedy-explainer",
+      "visualMode": "paint",
+      "hookOptions": [
+        "It's 2 a.m. You just wanted to sleep, and your brain just opened a courtroom.",
+        "Every stage of a 2 a.m. imaginary argument, explained in 25 seconds.",
+        "Why your brain turns into a superhero lawyer the second you try to sleep."
+      ],
+      "selectedHook": "It's 2 a.m. You just wanted to sleep, and your brain just opened a courtroom.",
+      "config": {
+        "voice": "en-US-AndrewMultilingualNeural",
+        "voiceSpeed": 1.05,
+        "music": "funny/quirky",
+        "musicVolume": "low",
+        "captionPosition": "bottom",
+        "orientation": "portrait",
+        "paddingBack": 450,
+        "visualMode": "paint"
+      },
+      "scenes": [
+        {
+          "text": "It's 2 a.m. You just wanted to sleep, and your brain just opened a courtroom.",
+          "onScreenText": "2 A.M. COURTROOM",
+          "imagePrompt": "wide awake stickman sitting up in bed holding a wooden judge gavel, tired wide eyes"
+        },
+        {
+          "text": "Stage one: the flashback. Remember that awkward thing you said three years ago? Now you do.",
+          "onScreenText": "STAGE 1: FLASHBACK",
+          "imagePrompt": "embarrassed stickman covering his face with both hands, small blue sweat drop"
+        },
+        {
+          "text": "Stage two: the rematch. Suddenly you're a genius lawyer dropping the greatest comeback in history.",
+          "onScreenText": "STAGE 2: THE COMEBACK",
+          "imagePrompt": "confident stickman wearing a red superhero cape pointing forward dramatically like a lawyer"
+        },
+        {
+          "text": "Stage three: victory. You just beat a guy who is peacefully asleep right now.",
+          "onScreenText": "STAGE 3: FAKE VICTORY",
+          "imagePrompt": "proud smiling stickman holding up a giant shiny gold trophy cup"
+        },
+        {
+          "text": "Stage four: panic. You check the clock and realize you have three hours before work.",
+          "onScreenText": "STAGE 4: 4:00 A.M.",
+          "imagePrompt": "shocked stickman with hands on head staring at a giant red alarm clock"
+        },
+        {
+          "text": "The worst part? Tomorrow you'll see them, smile, say hey, and walk away.",
+          "onScreenText": "THE NEXT DAY",
+          "imagePrompt": "two awkward stickmen smiling politely and waving hello to each other"
+        },
+        {
+          "text": "And that's why your brain starts a brand new trial the second you hit the pillow.",
+          "onScreenText": "SEE YOU AT 2 A.M.",
+          "imagePrompt": "sleepy stickman lying face down on a pillow with a pink cartoon brain floating above him"
+        }
+      ]
+    }
+  ]
+}

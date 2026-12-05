@@ -1,0 +1,172 @@
+{
+  "niche": "psychology",
+  "shorts": [
+    {
+      "topicKey": "stickman-dry-text-spiral",
+      "title": "Why a Two-Word Text Makes Your Brain Spiral",
+      "description": "When a reply is short or late, your brain fills the blank with worst-case scenarios to brace for impact. #psychology #overthinking #relationships #shorts",
+      "tags": ["psychology", "overthinking", "texting", "relationships", "shorts"],
+      "niche": "psychology",
+      "visualMode": "stickman",
+      "hookOptions": [
+        "They replied with just 'okay,' and your brain already invented five disasters.",
+        "Why does three hours of silence feel louder than an actual argument?",
+        "A dry text isn't proof they're mad—just fuel for your overthinking."
+      ],
+      "selectedHook": "They replied with just 'okay,' and your brain already invented five disasters.",
+      "config": {
+        "voice": "en-US-AndrewMultilingualNeural",
+        "voiceSpeed": 1,
+        "music": "chill",
+        "musicVolume": "low",
+        "captionPosition": "bottom",
+        "captionBackgroundColor": "#171717",
+        "orientation": "portrait",
+        "paddingBack": 550,
+        "visualMode": "stickman"
+      },
+      "scenes": [
+        {
+          "text": "They replied with just 'okay,' and your brain already invented five disasters.",
+          "delivery": "hook",
+          "onScreenText": "JUST 'OKAY' / FIVE DISASTERS",
+          "animation": {
+            "pose": "panic",
+            "prop": "phone",
+            "accent": "#e5523d",
+            "motion": "draw",
+            "action": "scroll",
+            "setting": "bedroom",
+            "facing": "right",
+            "characterX": 0.36,
+            "partner": {
+              "pose": "idle",
+              "characterX": 0.72,
+              "facing": "left",
+              "variant": "ghost",
+              "label": "THEM"
+            },
+            "beats": [
+              { "at": 0, "pose": "panic", "prop": "phone", "characterX": 0.36 },
+              { "at": 0.45, "pose": "facepalm", "prop": "phone", "characterX": 0.39 },
+              { "at": 0.76, "pose": "panic", "prop": "speech", "characterX": 0.42 }
+            ]
+          }
+        },
+        {
+          "text": "No tone. No emoji. Suddenly you are rereading Tuesday's texts for clues.",
+          "delivery": "punch",
+          "onScreenText": "DETECTIVE MODE: ON",
+          "animation": {
+            "pose": "think",
+            "prop": "phone",
+            "accent": "#2f6f9d",
+            "motion": "draw",
+            "action": "scroll",
+            "setting": "room",
+            "facing": "right",
+            "characterX": 0.38,
+            "beats": [
+              { "at": 0, "pose": "think", "prop": "phone", "characterX": 0.38 },
+              { "at": 0.48, "pose": "walk", "prop": "phone", "characterX": 0.46 },
+              { "at": 0.78, "pose": "point", "prop": "phone", "characterX": 0.42 }
+            ]
+          }
+        },
+        {
+          "text": "Here is why: your brain hates an open loop more than bad news.",
+          "delivery": "serious",
+          "onScreenText": "AMBIGUITY FEELS LIKE THREAT",
+          "animation": {
+            "pose": "explain",
+            "prop": "brain",
+            "accent": "#e6b94d",
+            "motion": "draw",
+            "action": "explain",
+            "setting": "mind",
+            "facing": "right",
+            "characterX": 0.38,
+            "beats": [
+              { "at": 0, "pose": "explain", "prop": "brain", "characterX": 0.38 },
+              { "at": 0.5, "pose": "point", "prop": "loop", "characterX": 0.42 },
+              { "at": 0.8, "pose": "explain", "prop": "brain", "characterX": 0.4 }
+            ]
+          }
+        },
+        {
+          "text": "Without voice or body language, it fills the silence with worst-case guesses.",
+          "delivery": "serious",
+          "onScreenText": "SILENCE BECOMES A STORY",
+          "animation": {
+            "pose": "think",
+            "prop": "speech",
+            "accent": "#e5523d",
+            "motion": "draw",
+            "action": "ruminate",
+            "setting": "mind",
+            "facing": "right",
+            "characterX": 0.36,
+            "partner": {
+              "pose": "shrug",
+              "characterX": 0.72,
+              "facing": "left",
+              "variant": "ghost",
+              "label": "THEM"
+            },
+            "beats": [
+              { "at": 0, "pose": "think", "characterX": 0.36 },
+              { "at": 0.48, "pose": "panic", "characterX": 0.4 },
+              { "at": 0.8, "pose": "facepalm", "characterX": 0.38 }
+            ]
+          }
+        },
+        {
+          "text": "Most of the time, they are just driving, tired, or bad at texting.",
+          "delivery": "warm",
+          "onScreenText": "TIRED, NOT FURIOUS",
+          "animation": {
+            "pose": "shrug",
+            "prop": "clock",
+            "accent": "#3c8b5a",
+            "motion": "draw",
+            "action": "drop",
+            "setting": "room",
+            "facing": "right",
+            "characterX": 0.42,
+            "beats": [
+              { "at": 0, "pose": "shrug", "prop": "clock", "characterX": 0.42 },
+              { "at": 0.6, "pose": "celebrate", "prop": "phone", "characterX": 0.46 }
+            ]
+          }
+        },
+        {
+          "text": "So before you spiral over two words, ask yourself: is this a fact, or a guess?",
+          "delivery": "punch",
+          "onScreenText": "FACT OR GUESS?",
+          "animation": {
+            "pose": "explain",
+            "prop": "phone",
+            "accent": "#2f6f9d",
+            "motion": "loop",
+            "action": "shrug",
+            "setting": "room",
+            "facing": "right",
+            "characterX": 0.4,
+            "partner": {
+              "pose": "idle",
+              "characterX": 0.72,
+              "facing": "left",
+              "variant": "ghost",
+              "label": "THEM"
+            },
+            "beats": [
+              { "at": 0, "pose": "explain", "characterX": 0.4 },
+              { "at": 0.52, "pose": "point", "characterX": 0.44 },
+              { "at": 0.8, "pose": "shrug", "characterX": 0.4 }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

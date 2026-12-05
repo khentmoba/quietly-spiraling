@@ -1,0 +1,309 @@
+{
+  "shorts": [
+    {
+      "topicKey": "stickman-3-year-old-awkward-sentence",
+      "title": "2 AM Overthinking: Replaying 3-Year-Old Awkward Moments",
+      "description": "Nobody remembers what you said in 2023, except your brain at 2 AM.\n\nYour brain replays embarrassing moments at night to rehearse threat prevention, not because anyone actually noticed.\n\nSend this to the friend who still cringes at something they said in high school.\n\n#overthinking #socialanxiety #humanbehavior",
+      "tags": [
+        "overthinking",
+        "socialanxiety",
+        "humanbehavior"
+      ],
+      "hookOptions": [
+        "At 2 AM your brain replays one dumb sentence from 3 years ago.",
+        "Why does your brain replay one awkward joke nobody else even remembers?",
+        "One dumb sentence from 3 years ago still ruins your night at 2 AM."
+      ],
+      "selectedHook": "At 2 AM your brain replays one dumb sentence from 3 years ago.",
+      "config": {
+        "voice": "chatterbox",
+        "voiceSpeed": 1,
+        "music": "chill",
+        "musicVolume": "low",
+        "captionPosition": "bottom",
+        "captionBackgroundColor": "#e5523d",
+        "orientation": "portrait",
+        "paddingBack": 500,
+        "visualMode": "stickman"
+      },
+      "scenes": [
+        {
+          "text": "At 2 AM your brain replays one dumb sentence from 3 years ago.",
+          "onScreenText": "2 AM MEMORY REPLAY",
+          "animation": {
+            "setting": "room",
+            "motion": "pop",
+            "action": "argue",
+            "pose": "point",
+            "prop": "speech",
+            "accent": "#e5523d",
+            "camera": "punch_in",
+            "partner": {
+              "pose": "shrug",
+              "prop": "none",
+              "characterX": 0.74,
+              "facing": "left",
+              "variant": "solid",
+              "label": "EVERYONE ELSE"
+            },
+            "beats": [
+              {
+                "at": 0,
+                "pose": "idle",
+                "prop": "none",
+                "characterX": 0.3,
+                "facing": "right",
+                "camera": "wide"
+              },
+              {
+                "at": 0.35,
+                "pose": "point",
+                "prop": "speech",
+                "characterX": 0.34,
+                "facing": "right",
+                "camera": "punch_in"
+              },
+              {
+                "at": 0.72,
+                "pose": "panic",
+                "prop": "clock",
+                "characterX": 0.32,
+                "facing": "right",
+                "camera": "shake"
+              }
+            ]
+          },
+          "sfxCues": [
+            {
+              "sfx": "thud.wav",
+              "at": 0.06,
+              "volume": 0.26
+            }
+          ]
+        },
+        {
+          "text": "You cringe so hard you physically flinch in bed like that bullshit happened five minutes ago.",
+          "onScreenText": "STILL CRINGING NOW",
+          "animation": {
+            "setting": "bedroom",
+            "motion": "pop",
+            "action": "pace",
+            "pose": "think",
+            "prop": "phone",
+            "accent": "#e5523d",
+            "camera": "push_in",
+            "beats": [
+              {
+                "at": 0,
+                "pose": "idle",
+                "prop": "phone",
+                "characterX": 0.44,
+                "facing": "right",
+                "camera": "wide"
+              },
+              {
+                "at": 0.4,
+                "pose": "think",
+                "prop": "phone",
+                "characterX": 0.52,
+                "facing": "left",
+                "camera": "push_in"
+              },
+              {
+                "at": 0.75,
+                "pose": "facepalm",
+                "prop": "phone",
+                "characterX": 0.48,
+                "facing": "right",
+                "camera": "close_up"
+              }
+            ]
+          },
+          "sfx": "swish-1.wav"
+        },
+        {
+          "text": "Your nervous system treats social embarrassment like survival danger, so it keeps running the tape.",
+          "onScreenText": "EMBARRASSMENT = THREAT",
+          "animation": {
+            "setting": "mind",
+            "motion": "pop",
+            "action": "ruminate",
+            "pose": "explain",
+            "prop": "brain",
+            "accent": "#e6b94d",
+            "camera": "close_up",
+            "beats": [
+              {
+                "at": 0,
+                "pose": "explain",
+                "prop": "brain",
+                "characterX": 0.45,
+                "facing": "right",
+                "camera": "close_up"
+              },
+              {
+                "at": 0.45,
+                "pose": "think",
+                "prop": "loop",
+                "characterX": 0.5,
+                "facing": "right",
+                "camera": "push_in"
+              },
+              {
+                "at": 0.78,
+                "pose": "panic",
+                "prop": "loop",
+                "characterX": 0.54,
+                "facing": "left",
+                "camera": "shake"
+              }
+            ]
+          },
+          "sfx": "swish-2.wav"
+        },
+        {
+          "text": "Meanwhile, you are arguing with a ghost audience that stopped thinking about you before they got home.",
+          "onScreenText": "NOBODY IS WATCHING",
+          "animation": {
+            "setting": "mind",
+            "motion": "pop",
+            "action": "argue",
+            "pose": "point",
+            "prop": "mirror",
+            "accent": "#e5523d",
+            "camera": "shake",
+            "partner": {
+              "pose": "think",
+              "prop": "none",
+              "characterX": 0.74,
+              "facing": "left",
+              "variant": "ghost",
+              "label": "YOUR BRAIN"
+            },
+            "beats": [
+              {
+                "at": 0,
+                "pose": "point",
+                "prop": "speech",
+                "characterX": 0.28,
+                "facing": "right",
+                "camera": "wide"
+              },
+              {
+                "at": 0.4,
+                "pose": "panic",
+                "prop": "clock",
+                "characterX": 0.34,
+                "facing": "right",
+                "camera": "shake"
+              },
+              {
+                "at": 0.74,
+                "pose": "facepalm",
+                "prop": "none",
+                "characterX": 0.32,
+                "facing": "right",
+                "camera": "punch_in"
+              }
+            ]
+          },
+          "sfx": "swish-3.wav"
+        },
+        {
+          "text": "Everyone else is way too busy worrying about their own damn awkward moments to remember yours.",
+          "onScreenText": "THEY FORGOT ALREADY",
+          "animation": {
+            "setting": "street",
+            "motion": "pop",
+            "action": "pace",
+            "pose": "walk",
+            "prop": "coffee",
+            "accent": "#e6b94d",
+            "camera": "wide",
+            "partner": {
+              "pose": "shrug",
+              "prop": "coffee",
+              "characterX": 0.74,
+              "facing": "left",
+              "variant": "solid",
+              "label": "EVERYONE ELSE"
+            },
+            "beats": [
+              {
+                "at": 0,
+                "pose": "shrug",
+                "prop": "none",
+                "characterX": 0.3,
+                "facing": "right",
+                "camera": "wide"
+              },
+              {
+                "at": 0.5,
+                "pose": "walk",
+                "prop": "coffee",
+                "characterX": 0.44,
+                "facing": "right",
+                "camera": "push_in"
+              },
+              {
+                "at": 0.8,
+                "pose": "explain",
+                "prop": "check",
+                "characterX": 0.5,
+                "facing": "right",
+                "camera": "punch_in"
+              }
+            ]
+          },
+          "sfxCues": [
+            {
+              "sfx": "notif-ding.wav",
+              "at": 0.1,
+              "volume": 0.22
+            }
+          ]
+        },
+        {
+          "text": "If you cringe at your old self, it just means you grew. Tell your brain to shut up and sleep.",
+          "onScreenText": "LET IT GO",
+          "animation": {
+            "setting": "room",
+            "motion": "pop",
+            "action": "drop",
+            "pose": "explain",
+            "prop": "check",
+            "accent": "#22c55e",
+            "camera": "push_in",
+            "beats": [
+              {
+                "at": 0,
+                "pose": "explain",
+                "prop": "none",
+                "characterX": 0.46,
+                "facing": "right",
+                "camera": "wide"
+              },
+              {
+                "at": 0.52,
+                "pose": "shrug",
+                "prop": "none",
+                "characterX": 0.48,
+                "facing": "right",
+                "camera": "push_in"
+              },
+              {
+                "at": 0.78,
+                "pose": "celebrate",
+                "prop": "check",
+                "characterX": 0.5,
+                "facing": "right",
+                "camera": "punch_in"
+              }
+            ]
+          },
+          "sfx": "pop.wav"
+        }
+      ]
+    }
+  ]
+}

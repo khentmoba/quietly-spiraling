@@ -1,0 +1,91 @@
+{
+  "niche": "psychology",
+  "shorts": [
+    {
+      "topicKey": "stickman-2am-fake-argument",
+      "title": "Why Your Brain Argues With People Who Are Not There",
+      "description": "Your 2 AM mental argument is a threat rehearsal, not a prediction. #psychology #overthinking #shorts",
+      "tags": ["psychology", "overthinking", "rumination", "shorts"],
+      "niche": "psychology",
+      "visualMode": "stickman",
+      "hookOptions": [
+        "Your brain is arguing with someone who is not there.",
+        "That 2 AM argument in your head is not preparation.",
+        "You are losing sleep to a conversation that never happened."
+      ],
+      "selectedHook": "Your brain is arguing with someone who is not there.",
+      "config": {
+        "voice": "am_onyx",
+        "music": "contemplative",
+        "musicVolume": "low",
+        "captionPosition": "bottom",
+        "captionBackgroundColor": "#171717",
+        "orientation": "portrait",
+        "paddingBack": 1000,
+        "visualMode": "stickman"
+      },
+      "scenes": [
+        {
+          "text": "Your brain is arguing with someone who is not there.",
+          "onScreenText": "ARGUING WITH NO ONE",
+          "animation": {
+            "pose": "panic",
+            "prop": "speech",
+            "accent": "#e5523d",
+            "motion": "draw"
+          }
+        },
+        {
+          "text": "It replays the conversation and writes a better ending.",
+          "onScreenText": "REWRITING THE ENDING",
+          "animation": {
+            "pose": "think",
+            "prop": "loop",
+            "accent": "#2f6f9d",
+            "motion": "draw"
+          }
+        },
+        {
+          "text": "That is your threat system trying to protect you from a social mistake.",
+          "onScreenText": "THREAT SYSTEM, NOT TRUTH",
+          "animation": {
+            "pose": "explain",
+            "prop": "brain",
+            "accent": "#e6b94d",
+            "motion": "draw"
+          }
+        },
+        {
+          "text": "But the more you rehearse, the more real the danger feels.",
+          "onScreenText": "REHEARSAL FEEDS THE FEAR",
+          "animation": {
+            "pose": "facepalm",
+            "prop": "loop",
+            "accent": "#e5523d",
+            "motion": "draw"
+          }
+        },
+        {
+          "text": "Name the story, tell yourself it is not happening now, and put it down.",
+          "onScreenText": "NAME IT. DROP IT.",
+          "animation": {
+            "pose": "point",
+            "prop": "check",
+            "accent": "#3c8b5a",
+            "motion": "draw"
+          }
+        },
+        {
+          "text": "You cannot lose an argument that never happened.",
+          "onScreenText": "IT NEVER HAPPENED",
+          "animation": {
+            "pose": "shrug",
+            "prop": "phone",
+            "accent": "#e5523d",
+            "motion": "loop"
+          }
+        }
+      ]
+    }
+  ]
+}

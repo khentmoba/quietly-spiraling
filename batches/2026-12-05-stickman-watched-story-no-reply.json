@@ -1,0 +1,284 @@
+{
+  "shorts": [
+    {
+      "topicKey": "stickman-watched-story-no-reply",
+      "title": "Texting Anxiety: They Watched Your Story But Did Not Reply",
+      "description": "Ignored your text for 4 hours, then popped right up in your story views.\n\nSeeing someone watch your story without replying triggers overthinking because your brain reads passive scrolling as intentional avoidance.\n\nSend this to the friend who checks their story viewers like an FBI agent.\n\n#textinganxiety #overthinking #datingpsychology",
+      "tags": [
+        "textinganxiety",
+        "overthinking",
+        "datingpsychology"
+      ],
+      "hookOptions": [
+        "4 hours ignoring your text, yet they instantly watch your Instagram story.",
+        "Ignored for 4 hours, then their face pops right up in your story views.",
+        "Why does watching your story without replying feel like personal disrespect?"
+      ],
+      "selectedHook": "4 hours ignoring your text, yet they instantly watch your Instagram story.",
+      "config": {
+        "voice": "chatterbox",
+        "voiceSpeed": 1,
+        "music": "chill",
+        "musicVolume": "low",
+        "captionPosition": "bottom",
+        "captionBackgroundColor": "#e5523d",
+        "orientation": "portrait",
+        "paddingBack": 500,
+        "visualMode": "stickman"
+      },
+      "scenes": [
+        {
+          "text": "4 hours ignoring your text, yet they instantly watch your Instagram story.",
+          "onScreenText": "WATCHED STORY, NO REPLY",
+          "phoneChat": {
+            "contactName": "Taylor",
+            "subtitle": "Active now",
+            "timeLabel": "4:20 PM",
+            "theme": "dark",
+            "messages": [
+              {
+                "side": "sent",
+                "text": "Yo are you still free to grab food tonight?",
+                "at": 0,
+                "status": "Read 4:20 PM"
+              }
+            ],
+            "punchZoomAt": 0.58
+          },
+          "sfxCues": [
+            {
+              "sfx": "typing-pop.wav",
+              "at": 0.08,
+              "volume": 0.25
+            },
+            {
+              "sfx": "thud.wav",
+              "at": 0.58,
+              "volume": 0.3
+            }
+          ]
+        },
+        {
+          "text": "You stare at their little profile icon like you just caught them red handed in a crime.",
+          "onScreenText": "CAUGHT RED HANDED",
+          "animation": {
+            "setting": "bedroom",
+            "motion": "pop",
+            "action": "scroll",
+            "pose": "idle",
+            "prop": "phone",
+            "accent": "#e5523d",
+            "camera": "push_in",
+            "beats": [
+              {
+                "at": 0,
+                "pose": "idle",
+                "prop": "phone",
+                "characterX": 0.48,
+                "facing": "right",
+                "camera": "wide"
+              },
+              {
+                "at": 0.35,
+                "pose": "think",
+                "prop": "phone",
+                "characterX": 0.5,
+                "facing": "right",
+                "camera": "push_in"
+              },
+              {
+                "at": 0.72,
+                "pose": "panic",
+                "prop": "phone",
+                "characterX": 0.52,
+                "facing": "right",
+                "camera": "punch_in"
+              }
+            ]
+          },
+          "sfx": "swish-1.wav"
+        },
+        {
+          "text": "Your brain confuses mindless scrolling with real social energy, so it treats the silence like disrespect.",
+          "onScreenText": "SCROLLING != ENERGY",
+          "animation": {
+            "setting": "mind",
+            "motion": "pop",
+            "action": "ruminate",
+            "pose": "explain",
+            "prop": "brain",
+            "accent": "#e6b94d",
+            "camera": "close_up",
+            "beats": [
+              {
+                "at": 0,
+                "pose": "explain",
+                "prop": "brain",
+                "characterX": 0.45,
+                "facing": "right",
+                "camera": "close_up"
+              },
+              {
+                "at": 0.42,
+                "pose": "think",
+                "prop": "loop",
+                "characterX": 0.5,
+                "facing": "right",
+                "camera": "push_in"
+              },
+              {
+                "at": 0.76,
+                "pose": "panic",
+                "prop": "clock",
+                "characterX": 0.54,
+                "facing": "left",
+                "camera": "shake"
+              }
+            ]
+          },
+          "sfx": "swish-2.wav"
+        },
+        {
+          "text": "Ten seconds later, you are typing a petty passive aggressive message and deleting every single word.",
+          "onScreenText": "PETTY DRAFT DELETED",
+          "phoneChat": {
+            "contactName": "Taylor",
+            "subtitle": "Last seen 1m ago",
+            "timeLabel": "8:32 PM",
+            "theme": "dark",
+            "messages": [
+              {
+                "side": "sent",
+                "text": "Yo are you still free to grab food tonight?",
+                "at": 0
+              },
+              {
+                "side": "sent",
+                "text": "Viewed your story 2m ago",
+                "at": 0,
+                "status": "Read 8:32 PM"
+              }
+            ],
+            "draftText": "Oh so you have time for Instagram huh",
+            "draftAt": 0.08,
+            "draftEraseAt": 0.72
+          },
+          "sfxCues": [
+            {
+              "sfx": "typing-pop.wav",
+              "at": 0.1,
+              "volume": 0.22
+            },
+            {
+              "sfx": "thud.wav",
+              "at": 0.72,
+              "volume": 0.26
+            }
+          ]
+        },
+        {
+          "text": "By minute two, you have already decided they hate you and planned your whole dramatic exit.",
+          "onScreenText": "DRAMATIC EXIT PLANNED",
+          "animation": {
+            "setting": "room",
+            "motion": "pop",
+            "action": "argue",
+            "pose": "point",
+            "prop": "speech",
+            "accent": "#e5523d",
+            "camera": "shake",
+            "partner": {
+              "pose": "shrug",
+              "prop": "none",
+              "characterX": 0.74,
+              "facing": "left",
+              "variant": "ghost",
+              "label": "IN YOUR HEAD"
+            },
+            "beats": [
+              {
+                "at": 0,
+                "pose": "point",
+                "prop": "speech",
+                "characterX": 0.28,
+                "facing": "right",
+                "camera": "wide"
+              },
+              {
+                "at": 0.38,
+                "pose": "panic",
+                "prop": "clock",
+                "characterX": 0.34,
+                "facing": "right",
+                "camera": "shake"
+              },
+              {
+                "at": 0.72,
+                "pose": "facepalm",
+                "prop": "phone",
+                "characterX": 0.32,
+                "facing": "right",
+                "camera": "punch_in"
+              }
+            ]
+          },
+          "sfx": "swish-3.wav"
+        },
+        {
+          "text": "Meanwhile, they were brain dead tapping through stories on the toilet. Close the damn app and breathe.",
+          "onScreenText": "CLOSE THE APP",
+          "animation": {
+            "setting": "street",
+            "motion": "pop",
+            "action": "shrug",
+            "pose": "shrug",
+            "prop": "coffee",
+            "accent": "#22c55e",
+            "camera": "wide",
+            "partner": {
+              "pose": "idle",
+              "prop": "coffee",
+              "characterX": 0.74,
+              "facing": "left",
+              "variant": "solid",
+              "label": "THEM"
+            },
+            "beats": [
+              {
+                "at": 0,
+                "pose": "shrug",
+                "prop": "phone",
+                "characterX": 0.3,
+                "facing": "right",
+                "camera": "wide"
+              },
+              {
+                "at": 0.48,
+                "pose": "walk",
+                "prop": "none",
+                "characterX": 0.42,
+                "facing": "left",
+                "camera": "push_in"
+              },
+              {
+                "at": 0.78,
+                "pose": "celebrate",
+                "prop": "check",
+                "characterX": 0.5,
+                "facing": "right",
+                "camera": "punch_in"
+              }
+            ]
+          },
+          "sfxCues": [
+            {
+              "sfx": "notif-ding.wav",
+              "at": 0.08,
+              "volume": 0.22
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

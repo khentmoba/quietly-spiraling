@@ -1,0 +1,35 @@
+{
+  "niche": "psychology",
+  "shorts": [
+    {
+      "topicKey": "zeigarnik-effect-unfinished-tasks",
+      "niche": "psychology",
+      "title": "Why Your Brain Can't Stop Thinking About Unfinished Things",
+      "description": "The Zeigarnik Effect explains why unfinished tasks haunt your mind while completed ones vanish. #psychology #mindset #shorts",
+      "tags": ["psychology", "zeigarnik effect", "human behavior", "shorts"],
+      "config": {
+        "voice": "am_onyx",
+        "music": "contemplative",
+        "musicVolume": "low",
+        "captionPosition": "center",
+        "captionBackgroundColor": "#0f172a",
+        "orientation": "portrait",
+        "paddingBack": 1000
+      },
+      "scenes": [
+        {
+          "text": "Ever notice how a song stuck in your head is almost always just one unfinished verse?",
+          "searchTerms": ["headphones", "city night", "thinking"]
+        },
+        {
+          "text": "Psychologist Bluma Zeigarnik noticed waiters remembered unpaid orders perfectly, yet forgot them seconds after the bill was paid.",
+          "searchTerms": ["restaurant", "coffee shop", "clock"]
+        },
+        {
+          "text": "Your brain treats open loops like active alarms. Write down the exact next step, and your mind finally lets it go.",
+          "searchTerms": ["writing notebook", "sunrise", "workspace"]
+        }
+      ]
+    }
+  ]
+}

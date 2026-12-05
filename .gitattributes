@@ -1,0 +1,2 @@
+# Shell hooks are executed by sh: keep LF so Windows checkouts do not break them.
+.githooks/* text eol=lf

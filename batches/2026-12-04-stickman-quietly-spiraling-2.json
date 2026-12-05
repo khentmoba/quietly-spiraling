@@ -1,0 +1,146 @@
+{
+  "niche": "psychology",
+  "shorts": [
+    {
+      "topicKey": "stickman-mixed-signals-addiction",
+      "title": "Why Mixed Signals Hook You Harder Than Certainty",
+      "description": "Unpredictable affection triggers the same brain loop as a slot machine, making relief feel like chemistry. #psychology #relationships #overthinking #shorts",
+      "tags": ["stickman", "psychology", "relationships", "overthinking", "shorts"],
+      "niche": "psychology",
+      "visualMode": "stickman",
+      "hookOptions": [
+        "Why do mixed signals feel more addictive than someone actually showing up?",
+        "You are not obsessed with them. You are hooked on guessing.",
+        "Calm consistency feels safe, so why does hot-and-cold texting feel electric?"
+      ],
+      "selectedHook": "Why do mixed signals feel more addictive than someone actually showing up?",
+      "config": {
+        "voice": "en-US-AndrewMultilingualNeural",
+        "voiceSpeed": 1,
+        "music": "chill",
+        "musicVolume": "low",
+        "captionPosition": "bottom",
+        "captionBackgroundColor": "#171717",
+        "orientation": "portrait",
+        "paddingBack": 550,
+        "visualMode": "stickman"
+      },
+      "scenes": [
+        {
+          "text": "Why do mixed signals feel more addictive than someone actually showing up?",
+          "delivery": "hook",
+          "onScreenText": "MIXED SIGNALS vs. CERTAINTY",
+          "animation": {
+            "pose": "panic",
+            "prop": "phone",
+            "accent": "#e5523d",
+            "motion": "draw",
+            "action": "scroll",
+            "setting": "bedroom",
+            "facing": "right",
+            "characterX": 0.36,
+            "partner": {
+              "pose": "shrug",
+              "characterX": 0.72,
+              "facing": "left",
+              "variant": "ghost",
+              "label": "THEM"
+            },
+            "beats": [
+              { "at": 0, "pose": "panic", "prop": "phone", "characterX": 0.36 },
+              { "at": 0.48, "pose": "think", "prop": "phone", "characterX": 0.4 },
+              { "at": 0.78, "pose": "facepalm", "prop": "phone", "characterX": 0.38 }
+            ]
+          }
+        },
+        {
+          "text": "Three days of silence, one warm text at midnight, and suddenly your whole mood resets.",
+          "delivery": "serious",
+          "onScreenText": "SILENCE -> WARMTH -> SILENCE",
+          "animation": {
+            "pose": "think",
+            "prop": "phone",
+            "accent": "#e6b94d",
+            "motion": "draw",
+            "action": "ruminate",
+            "setting": "room",
+            "facing": "right",
+            "characterX": 0.36,
+            "partner": {
+              "pose": "idle",
+              "characterX": 0.72,
+              "facing": "left",
+              "variant": "ghost",
+              "label": "THEM"
+            },
+            "beats": [
+              { "at": 0, "pose": "think", "prop": "clock", "characterX": 0.36 },
+              { "at": 0.5, "pose": "celebrate", "prop": "speech", "characterX": 0.42 },
+              { "at": 0.8, "pose": "explain", "prop": "phone", "characterX": 0.4 }
+            ]
+          }
+        },
+        {
+          "text": "Psychologists call this intermittent reinforcement. Your brain treats unpredictable affection just like a slot machine.",
+          "delivery": "serious",
+          "onScreenText": "THE SLOT MACHINE EFFECT",
+          "animation": {
+            "pose": "explain",
+            "prop": "brain",
+            "accent": "#2f6f9d",
+            "motion": "draw",
+            "action": "explain",
+            "setting": "mind",
+            "facing": "right",
+            "characterX": 0.38,
+            "beats": [
+              { "at": 0, "pose": "explain", "prop": "brain", "characterX": 0.38 },
+              { "at": 0.52, "pose": "point", "prop": "brain", "characterX": 0.44 },
+              { "at": 0.82, "pose": "explain", "prop": "loop", "characterX": 0.4 }
+            ]
+          }
+        },
+        {
+          "text": "Every rare reply hits like a tiny jackpot, so you start mistaking simple relief for real chemistry.",
+          "delivery": "warm",
+          "onScreenText": "NOT CHEMISTRY. RELIEF.",
+          "animation": {
+            "pose": "run",
+            "prop": "loop",
+            "accent": "#e5523d",
+            "motion": "draw",
+            "action": "ruminate",
+            "setting": "mind",
+            "facing": "right",
+            "characterX": 0.36,
+            "beats": [
+              { "at": 0, "pose": "run", "prop": "loop", "characterX": 0.36 },
+              { "at": 0.5, "pose": "think", "prop": "phone", "characterX": 0.44 },
+              { "at": 0.8, "pose": "facepalm", "prop": "brain", "characterX": 0.4 }
+            ]
+          }
+        },
+        {
+          "text": "Real interest never leaves you decoding timestamps alone. Next time they pull away, stop pulling the lever.",
+          "delivery": "punch",
+          "onScreenText": "STOP PULLING THE LEVER",
+          "animation": {
+            "pose": "explain",
+            "prop": "loop",
+            "accent": "#e6b94d",
+            "motion": "pop",
+            "action": "drop",
+            "setting": "room",
+            "facing": "right",
+            "characterX": 0.42,
+            "beats": [
+              { "at": 0, "pose": "explain", "prop": "loop", "characterX": 0.42 },
+              { "at": 0.55, "pose": "point", "prop": "none", "characterX": 0.45 },
+              { "at": 0.82, "pose": "celebrate", "prop": "none", "characterX": 0.46 }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

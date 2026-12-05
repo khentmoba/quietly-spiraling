@@ -1,0 +1,159 @@
+{
+  "version": "1.0-quietly-spiraling",
+  "channel": "Quietly Spiraling",
+  "niche": "relationships, human behavior, overthinking",
+  "note": "16 hook formulas tuned for Quietly Spiraling Reels, Shorts, and TikToks. Every Reel fires two hooks at once: the spoken line (~2s) and the on-screen line (~1s, read muted). Keep on-screen text blunt, <= 6 words, and distinct from the spoken line.",
+  "rules": [
+    "Write the spoken hook and on-screen hook separately. On-screen text is shorter and blunter (<= 6 words).",
+    "Start at second six: drop straight into the tension, moment, or behavior — zero greetings or setup.",
+    "Anchor the line in a concrete moment (2 a.m., left on read, a period at the end of 'okay.', a dream, 45 minutes of Netflix scrolling).",
+    "Optimize for DM sends: pick moments viewers immediately want to forward to a partner or best friend.",
+    "Deliver the emotional recognition or psychological explanation before the halfway mark."
+  ],
+  "hooks": [
+    {
+      "id": 1,
+      "name": "Absurd Relationship Trial",
+      "template": "{Partner} is mad at you for {absurd/unfair thing} and {escalating consequence}.",
+      "example": "She's mad at you for something you did in her dream.",
+      "on_screen": "GUILTY IN HER DREAM",
+      "best_for": "Low-poly 3D comedy skits and high DM-share relationship vignettes.",
+      "trap": "Explaining the joke in line one. Let the absurd accusation stand deadpan."
+    },
+    {
+      "id": 2,
+      "name": "2 A.M. Brain Hijack",
+      "template": "It's {late hour} and your brain just {unwanted mental loop}.",
+      "example": "It's 2 a.m. and your brain is rehearsing an argument with someone who is asleep.",
+      "on_screen": "2 A.M. FAKE ARGUMENT",
+      "best_for": "Paint Explainer and stickman explainers about rumination and sleep-time overthinking.",
+      "trap": "Being vague ('you overthink at night'). Name the exact mental scene."
+    },
+    {
+      "id": 3,
+      "name": "The Micro-Signal",
+      "template": "One {tiny texting/social detail} and your nervous system {overreaction}.",
+      "example": "They replied 'okay.' with a period and now you are rewriting your last five texts.",
+      "on_screen": "THE PERIOD AFTER 'OKAY.'",
+      "best_for": "Relatable texting/mixed-signals stories with high save + DM-share rates.",
+      "trap": "Listing three micro-signals at once. Pick one hyper-specific cue."
+    },
+    {
+      "id": 4,
+      "name": "Quiet Part Out Loud",
+      "template": "Nobody tells you that {uncomfortable relationship/behavioral truth}.",
+      "example": "Nobody tells you that mixed signals usually mean they like the attention, not the commitment.",
+      "on_screen": "WHAT MIXED SIGNALS MEAN",
+      "best_for": "Non-follower reach and saves in psychology/dating explainers.",
+      "trap": "Saying a cliché everyone already agrees with. Keep it honest and slightly wry, never preachy."
+    },
+    {
+      "id": 5,
+      "name": "Negative Command",
+      "template": "Stop {common overthinking habit}. Your brain is actually {hidden mechanism}.",
+      "example": "Stop apologizing for someone else's bad mood. Here is why your brain does it automatically.",
+      "on_screen": "STOP APOLOGIZING FOR THIS",
+      "best_for": "Saves and comments on attachment or people-pleasing explainers.",
+      "trap": "Sounding like a corporate therapist. Stay grounded and human."
+    },
+    {
+      "id": 6,
+      "name": "You're Not X, You're Y",
+      "template": "You're not {surface label}. You're {deeper behavioral truth}.",
+      "example": "You're not bad at texting. You're exhausted from performing for people who drain you.",
+      "on_screen": "NOT BAD AT TEXTING",
+      "best_for": "Instant emotional relief that triggers saves and 'literally me' DMs.",
+      "trap": "Turning it into a toxic excuse. The reframe has to feel earned and observant."
+    },
+    {
+      "id": 7,
+      "name": "The Silent Test",
+      "template": "Notice what happens the moment you {small boundary/pause}.",
+      "example": "Watch what happens the first time you stop texting first for three days.",
+      "on_screen": "STOP TEXTING FIRST",
+      "best_for": "Curiosity-gap human behavior explainers.",
+      "trap": "Making it sound manipulative. Frame it as observation, not mind games."
+    },
+    {
+      "id": 8,
+      "name": "Time Collapse / Spiral Math",
+      "template": "{Short trigger} just turned into {absurdly long spiral}.",
+      "example": "A three-second awkward pause just cost you four hours of sleep.",
+      "on_screen": "3 SECONDS -> 4 HOURS",
+      "best_for": "Stickman and Paint Explainer comedy beats.",
+      "trap": "Exaggerating past relatability. Keep the ratio painfully believable."
+    },
+    {
+      "id": 9,
+      "name": "Named Effect in Plain English",
+      "template": "There is a psychology reason you {specific relatable behavior}.",
+      "example": "There is a psychology reason your brain replays cringe memories from six years ago.",
+      "on_screen": "WHY YOU REPLAY CRINGE",
+      "best_for": "Psychology explainers (Zeigarnik, Spotlight, Ben Franklin, attachment loops).",
+      "trap": "Leading with the academic Latin/jargon name in line one. Lead with the human symptom, name the effect in scene 2."
+    },
+    {
+      "id": 10,
+      "name": "The Real Translation",
+      "template": "When someone says '{innocent phrase}', what they actually mean is {subtext}.",
+      "example": "When they say 'I'm just really bad at checking my phone,' check how fast they reply to everyone else.",
+      "on_screen": "'I'M BAD AT MY PHONE'",
+      "best_for": "High-comment, high-DM-share dating dynamics.",
+      "trap": "Being bitter or cynical. Keep the tone wry and observant."
+    },
+    {
+      "id": 11,
+      "name": "The Unfinished Loop",
+      "template": "The only reason you still think about {person/moment} is {unexpected cause}.",
+      "example": "The only reason you still think about that almost-relationship is that it never got an ending.",
+      "on_screen": "WHY YOU STILL THINK OF THEM",
+      "best_for": "Deep-resonance relationship psychology Reels.",
+      "trap": "Promising 'the only reason' and then listing four unrelated points."
+    },
+    {
+      "id": 12,
+      "name": "Two Types in the Same Room",
+      "template": "Every couple has the person who {habit A} and the person who {habit B}.",
+      "example": "Every couple spends 45 minutes picking a movie only to fall asleep in ten.",
+      "on_screen": "45 MIN TO PICK A MOVIE",
+      "best_for": "Low-poly 3D couple skits built specifically for partner DM shares.",
+      "trap": "Using tired sitcom clichés. Zero in on one painfully accurate modern detail."
+    },
+    {
+      "id": 13,
+      "name": "Confession With a Twist",
+      "template": "I used to think {common belief} until I noticed {behavioral pattern}.",
+      "example": "I used to think silence meant peace until I realized I was just walking on eggshells.",
+      "on_screen": "SILENCE VS. PEACE",
+      "best_for": "Quiet, honest relationship vignettes (cutout or broll).",
+      "trap": "Making the opener too slow or diary-like. Cut straight to the contrast."
+    },
+    {
+      "id": 14,
+      "name": "The Fast Red/Green Tell",
+      "template": "You can tell how safe someone feels with you in {short moment}.",
+      "example": "You can tell how comfortable someone is with you by how weird they act when nothing is happening.",
+      "on_screen": "HOW TO TELL THEY FEEL SAFE",
+      "best_for": "Warm, shareable relationship insights.",
+      "trap": "Turning it into pop-psych diagnosis. Keep it grounded in observable behavior."
+    },
+    {
+      "id": 15,
+      "name": "The Internal Courtroom",
+      "template": "Welcome to {absurd mental venue} where your brain is {prosecuting you}.",
+      "example": "Your brain just opened a 2 a.m. courtroom over a text you sent in 2019.",
+      "on_screen": "2 A.M. BRAIN COURTROOM",
+      "best_for": "Paint Explainer and stickman comedy narratives.",
+      "trap": "Dropping the metaphor in scene 2. Commit to the visual gag all the way to the punchline."
+    },
+    {
+      "id": 16,
+      "name": "The Loop-Back Question",
+      "template": "Ever notice how you {relatable contradiction}?",
+      "example": "Notice how you leave ten texts unread because you need 'peace,' then check your phone every two minutes?",
+      "on_screen": "10 UNREAD TEXTS, STILL CHECKING",
+      "best_for": "Self-aware overthinking comedy that loops seamlessly back into scene 1.",
+      "trap": "Starting with weak filler like 'Have you ever noticed...' — trim to 'Notice how...' or drop the opener completely."
+    }
+  ]
+}

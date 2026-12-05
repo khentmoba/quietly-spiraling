@@ -1,0 +1,166 @@
+{
+  "niche": "psychology",
+  "shorts": [
+    {
+      "topicKey": "stickman-sunk-cost-trap",
+      "title": "The Sunk Cost Trap: Why You Can't Walk Away",
+      "description": "Your brain keeps paying extra time and stress just to avoid admitting a past loss. #psychology #cognitivebias #decisionmaking #shorts",
+      "tags": ["psychology", "sunk cost fallacy", "cognitive bias", "decision making", "shorts"],
+      "niche": "psychology",
+      "visualMode": "stickman",
+      "hookOptions": [
+        "You're already two hours in, you hate it—so why can't you walk away?",
+        "You're not finishing it because it's good—you're paying for yesterday.",
+        "That time and money are gone whether you quit now or suffer longer."
+      ],
+      "selectedHook": "You're already two hours in, you hate it—so why can't you walk away?",
+      "config": {
+        "voice": "en-US-AndrewMultilingualNeural",
+        "voiceSpeed": 1,
+        "music": "chill",
+        "musicVolume": "low",
+        "captionPosition": "bottom",
+        "captionBackgroundColor": "#171717",
+        "orientation": "portrait",
+        "paddingBack": 550,
+        "visualMode": "stickman"
+      },
+      "scenes": [
+        {
+          "text": "You're already two hours in, you hate it—so why can't you walk away?",
+          "delivery": "hook",
+          "onScreenText": "ALREADY 2 HOURS IN",
+          "animation": {
+            "pose": "panic",
+            "prop": "clock",
+            "accent": "#e5523d",
+            "motion": "draw",
+            "action": "ruminate",
+            "setting": "room",
+            "facing": "right",
+            "characterX": 0.4,
+            "beats": [
+              { "at": 0, "pose": "panic", "prop": "clock", "characterX": 0.4 },
+              { "at": 0.45, "pose": "facepalm", "prop": "money", "characterX": 0.44 },
+              { "at": 0.78, "pose": "shrug", "prop": "question", "characterX": 0.42 }
+            ]
+          }
+        },
+        {
+          "text": "You tell yourself quitting wastes the money, the effort, and the whole night.",
+          "delivery": "punch",
+          "onScreenText": "\"DON'T WASTE IT\"",
+          "animation": {
+            "pose": "explain",
+            "prop": "money",
+            "accent": "#2f6f9d",
+            "motion": "draw",
+            "action": "argue",
+            "setting": "mind",
+            "facing": "right",
+            "characterX": 0.34,
+            "partner": {
+              "pose": "point",
+              "characterX": 0.72,
+              "facing": "left",
+              "variant": "ghost",
+              "label": "PAST YOU"
+            },
+            "beats": [
+              { "at": 0, "pose": "explain", "prop": "money", "characterX": 0.34 },
+              { "at": 0.48, "pose": "point", "prop": "clock", "characterX": 0.38 },
+              { "at": 0.78, "pose": "think", "prop": "money", "characterX": 0.36 }
+            ]
+          }
+        },
+        {
+          "text": "That's the sunk cost fallacy. Your brain hates taking a loss so much...",
+          "delivery": "serious",
+          "onScreenText": "THE SUNK COST FALLACY",
+          "animation": {
+            "pose": "explain",
+            "prop": "brain",
+            "accent": "#e6b94d",
+            "motion": "draw",
+            "action": "explain",
+            "setting": "mind",
+            "facing": "right",
+            "characterX": 0.38,
+            "beats": [
+              { "at": 0, "pose": "explain", "prop": "brain", "characterX": 0.38 },
+              { "at": 0.5, "pose": "point", "prop": "brain", "characterX": 0.42 },
+              { "at": 0.8, "pose": "panic", "prop": "money", "characterX": 0.4 }
+            ]
+          }
+        },
+        {
+          "text": "...it keeps paying extra time and stress just to avoid admitting one bad bet.",
+          "delivery": "serious",
+          "onScreenText": "PAYING TWICE FOR ONE LOSS",
+          "animation": {
+            "pose": "walk",
+            "prop": "loop",
+            "accent": "#e5523d",
+            "motion": "draw",
+            "action": "pace",
+            "setting": "mind",
+            "facing": "right",
+            "characterX": 0.35,
+            "beats": [
+              { "at": 0, "pose": "walk", "prop": "loop", "characterX": 0.35 },
+              { "at": 0.45, "pose": "facepalm", "prop": "clock", "characterX": 0.48 },
+              { "at": 0.8, "pose": "panic", "prop": "loop", "characterX": 0.4 }
+            ]
+          }
+        },
+        {
+          "text": "Flip the question: if I were starting from zero today, would I still choose this?",
+          "delivery": "punch",
+          "onScreenText": "WOULD YOU START TODAY?",
+          "animation": {
+            "pose": "think",
+            "prop": "question",
+            "accent": "#3c8b5a",
+            "motion": "draw",
+            "action": "explain",
+            "setting": "room",
+            "facing": "right",
+            "characterX": 0.38,
+            "beats": [
+              { "at": 0, "pose": "think", "prop": "question", "characterX": 0.38 },
+              { "at": 0.45, "pose": "point", "prop": "arrow", "characterX": 0.44 },
+              { "at": 0.78, "pose": "celebrate", "prop": "check", "characterX": 0.46 }
+            ]
+          }
+        },
+        {
+          "text": "If the answer is no, stop paying tomorrow for a mistake you already bought.",
+          "delivery": "hook",
+          "onScreenText": "WALK AWAY EARLY",
+          "animation": {
+            "pose": "explain",
+            "prop": "money",
+            "accent": "#e5523d",
+            "motion": "loop",
+            "action": "drop",
+            "setting": "room",
+            "facing": "right",
+            "characterX": 0.4,
+            "partner": {
+              "pose": "shrug",
+              "characterX": 0.72,
+              "facing": "left",
+              "variant": "ghost",
+              "label": "PAST YOU"
+            },
+            "beats": [
+              { "at": 0, "pose": "explain", "prop": "money", "characterX": 0.4 },
+              { "at": 0.52, "pose": "walk", "prop": "arrow", "characterX": 0.48 },
+              { "at": 0.82, "pose": "shrug", "prop": "clock", "characterX": 0.42 }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

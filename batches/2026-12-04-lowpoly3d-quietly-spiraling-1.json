@@ -1,0 +1,144 @@
+{
+  "shorts": [
+    {
+      "topicKey": "lowpoly3d-period-text-forensics",
+      "title": "When She Texts \"I'm Fine.\" With a Period",
+      "description": "Turning a two-word text with a period into a forty-minute forensic investigation on the couch. #3danimation #comedy #relatable #relationships #shorts",
+      "tags": ["3d animation", "low poly", "relationships", "overthinking", "relatable", "shorts"],
+      "niche": "comedy-skit",
+      "visualMode": "lowpoly3d",
+      "hookOptions": [
+        "She texted 'I'm fine' with a period, and now you need backup.",
+        "A two-word text with a period just ruined your entire Tuesday night.",
+        "You have been staring at two words and a period for twenty minutes."
+      ],
+      "selectedHook": "She texted 'I'm fine' with a period, and now you need backup.",
+      "config": {
+        "voice": "en-US-AndrewNeural",
+        "voiceSpeed": 1,
+        "music": "chill",
+        "musicVolume": "low",
+        "captionPosition": "bottom",
+        "orientation": "portrait",
+        "paddingBack": 450,
+        "visualMode": "lowpoly3d"
+      },
+      "scenes": [
+        {
+          "text": "She texted 'I'm fine' with a period, and now you need backup.",
+          "onScreenText": "THE PERIOD",
+          "lowpoly": {
+            "camera": "wide",
+            "left": {
+              "expr": "neutral",
+              "pose": "rest",
+              "lookAt": "right",
+              "talking": false
+            },
+            "right": {
+              "expr": "worried",
+              "pose": "gesture",
+              "lookAt": "left",
+              "talking": true
+            }
+          }
+        },
+        {
+          "text": "You hand your friend the phone like it is a crime scene.",
+          "onScreenText": "CRIME SCENE",
+          "lowpoly": {
+            "camera": "close_right",
+            "left": {
+              "expr": "confused",
+              "pose": "rest",
+              "lookAt": "right",
+              "talking": false
+            },
+            "right": {
+              "expr": "worried",
+              "pose": "hands_up",
+              "lookAt": "left",
+              "talking": true
+            }
+          }
+        },
+        {
+          "text": "He zooms in on the punctuation like a detective reviewing security footage.",
+          "onScreenText": "ZOOMING IN",
+          "lowpoly": {
+            "camera": "close_left",
+            "left": {
+              "expr": "annoyed",
+              "pose": "crossed",
+              "lookAt": "down",
+              "talking": true
+            },
+            "right": {
+              "expr": "worried",
+              "pose": "rest",
+              "lookAt": "left",
+              "talking": false
+            }
+          }
+        },
+        {
+          "text": "Together, you spend forty minutes drafting a casual reply with zero exclamation points.",
+          "onScreenText": "40 MINUTES LATER",
+          "lowpoly": {
+            "camera": "mid_wide",
+            "left": {
+              "expr": "confused",
+              "pose": "gesture",
+              "lookAt": "right",
+              "talking": true
+            },
+            "right": {
+              "expr": "worried",
+              "pose": "gesture",
+              "lookAt": "left",
+              "talking": true
+            }
+          }
+        },
+        {
+          "text": "You finally hit send, then immediately regret every single word you chose.",
+          "onScreenText": "SENT",
+          "lowpoly": {
+            "camera": "close_right",
+            "left": {
+              "expr": "neutral",
+              "pose": "rest",
+              "lookAt": "right",
+              "talking": false
+            },
+            "right": {
+              "expr": "shocked",
+              "pose": "hands_up",
+              "lookAt": "camera",
+              "talking": true
+            }
+          }
+        },
+        {
+          "text": "Two seconds later she replies with a thumbs up, and you start over.",
+          "onScreenText": "THUMBS UP",
+          "lowpoly": {
+            "camera": "close_left",
+            "left": {
+              "expr": "smug",
+              "pose": "shrug",
+              "lookAt": "camera",
+              "talking": true
+            },
+            "right": {
+              "expr": "shocked",
+              "pose": "rest",
+              "lookAt": "down",
+              "talking": false
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

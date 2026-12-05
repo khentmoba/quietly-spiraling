@@ -1,0 +1,185 @@
+{
+  "shorts": [
+    {
+      "topicKey": "stickman-typing-dots-vanished",
+      "title": "Why Disappearing Typing Dots Make Your Brain Spiral",
+      "description": "They typed for 14 seconds and vanished — and your nervous system called an emergency meeting.\n\nAmbiguity triggers overthinking because your brain treats unfinished texting loops like threat.\n\nSend this to the friend who watches typing bubbles like a hawk.\n\n#overthinking #textinganxiety #relationshippsychology",
+      "tags": [
+        "overthinking",
+        "textinganxiety",
+        "relationshippsychology"
+      ],
+      "hookOptions": [
+        "Someone types a text for 14 seconds, stops, and you immediately lose your shit.",
+        "Watching someone type a text for 14 seconds and suddenly stop breaks your brain.",
+        "Why does someone typing a text and stopping feel worse than being ignored?"
+      ],
+      "selectedHook": "Someone types a text for 14 seconds, stops, and you immediately lose your shit.",
+      "config": {
+        "voice": "chatterbox",
+        "voiceSpeed": 1,
+        "music": "chill",
+        "musicVolume": "low",
+        "captionPosition": "bottom",
+        "captionBackgroundColor": "#e5523d",
+        "orientation": "portrait",
+        "paddingBack": 500,
+        "visualMode": "stickman"
+      },
+      "scenes": [
+        {
+          "text": "Someone types a text for 14 seconds, stops, and you immediately lose your shit.",
+          "onScreenText": "TYPING... THEN GONE",
+          "phoneChat": {
+            "contactName": "Alex",
+            "subtitle": "Active now",
+            "timeLabel": "11:42 PM",
+            "theme": "dark",
+            "messages": [
+              {
+                "side": "sent",
+                "text": "Hey, are we still good for tonight?",
+                "at": 0,
+                "status": "Read 11:42 PM"
+              }
+            ],
+            "typingDots": {
+              "startAt": 0,
+              "endAt": 0.58,
+              "vanishFlash": true
+            },
+            "punchZoomAt": 0.58
+          },
+          "sfxCues": [
+            { "sfx": "typing-pop.wav", "at": 0.08, "volume": 0.25 },
+            { "sfx": "thud.wav", "at": 0.58, "volume": 0.3 }
+          ]
+        },
+        {
+          "text": "You stare at that blank chat screen wondering what the hell they just deleted before sending it.",
+          "onScreenText": "WHAT DID THEY DELETE?",
+          "animation": {
+            "setting": "bedroom",
+            "motion": "pop",
+            "action": "scroll",
+            "pose": "idle",
+            "prop": "phone",
+            "accent": "#e5523d",
+            "camera": "push_in",
+            "beats": [
+              { "at": 0, "pose": "idle", "prop": "phone", "characterX": 0.48, "facing": "right", "camera": "wide" },
+              { "at": 0.35, "pose": "think", "prop": "phone", "characterX": 0.5, "facing": "right", "camera": "push_in" },
+              { "at": 0.72, "pose": "panic", "prop": "phone", "characterX": 0.52, "facing": "right", "camera": "punch_in" }
+            ]
+          },
+          "sfx": "swish-1.wav"
+        },
+        {
+          "text": "Your brain hates an unfinished loop, so it treats sudden silence like a damn threat.",
+          "onScreenText": "SILENCE = DANGER",
+          "animation": {
+            "setting": "mind",
+            "motion": "pop",
+            "action": "ruminate",
+            "pose": "explain",
+            "prop": "brain",
+            "accent": "#e6b94d",
+            "camera": "close_up",
+            "beats": [
+              { "at": 0, "pose": "explain", "prop": "brain", "characterX": 0.45, "facing": "right", "camera": "close_up" },
+              { "at": 0.42, "pose": "think", "prop": "loop", "characterX": 0.5, "facing": "right", "camera": "push_in" },
+              { "at": 0.76, "pose": "panic", "prop": "clock", "characterX": 0.54, "facing": "left", "camera": "shake" }
+            ]
+          },
+          "sfx": "swish-2.wav"
+        },
+        {
+          "text": "In ten seconds, you reread your last five texts hunting for some hidden bullshit you did not mean.",
+          "onScreenText": "REREADING EVERYTHING",
+          "phoneChat": {
+            "contactName": "Alex",
+            "subtitle": "Last seen 1m ago",
+            "timeLabel": "11:43 PM",
+            "theme": "dark",
+            "messages": [
+              {
+                "side": "sent",
+                "text": "Hey, are we still good for tonight?",
+                "at": 0
+              },
+              {
+                "side": "sent",
+                "text": "No rush at all, just checking in",
+                "at": 0,
+                "status": "Read 11:43 PM"
+              }
+            ],
+            "draftText": "Wait did I piss you off?",
+            "draftAt": 0.08,
+            "draftEraseAt": 0.72
+          },
+          "sfxCues": [
+            { "sfx": "typing-pop.wav", "at": 0.1, "volume": 0.22 },
+            { "sfx": "thud.wav", "at": 0.72, "volume": 0.26 }
+          ]
+        },
+        {
+          "text": "By minute two, you have invented three fake fights and drafted an apology you do not even owe.",
+          "onScreenText": "3 FAKE ARGUMENTS",
+          "animation": {
+            "setting": "room",
+            "motion": "pop",
+            "action": "argue",
+            "pose": "point",
+            "prop": "speech",
+            "accent": "#e5523d",
+            "camera": "shake",
+            "partner": {
+              "pose": "shrug",
+              "prop": "none",
+              "characterX": 0.74,
+              "facing": "left",
+              "variant": "ghost",
+              "label": "IN YOUR HEAD"
+            },
+            "beats": [
+              { "at": 0, "pose": "point", "prop": "speech", "characterX": 0.28, "facing": "right", "camera": "wide" },
+              { "at": 0.38, "pose": "panic", "prop": "clock", "characterX": 0.34, "facing": "right", "camera": "shake" },
+              { "at": 0.72, "pose": "facepalm", "prop": "phone", "characterX": 0.32, "facing": "right", "camera": "punch_in" }
+            ]
+          },
+          "sfx": "swish-3.wav"
+        },
+        {
+          "text": "Meanwhile, they just got distracted ordering coffee. Put the damn phone down before the next text starts it again.",
+          "onScreenText": "LOCK YOUR PHONE",
+          "animation": {
+            "setting": "street",
+            "motion": "pop",
+            "action": "shrug",
+            "pose": "shrug",
+            "prop": "coffee",
+            "accent": "#22c55e",
+            "camera": "wide",
+            "partner": {
+              "pose": "idle",
+              "prop": "coffee",
+              "characterX": 0.74,
+              "facing": "left",
+              "variant": "solid",
+              "label": "THEM"
+            },
+            "beats": [
+              { "at": 0, "pose": "shrug", "prop": "phone", "characterX": 0.3, "facing": "right", "camera": "wide" },
+              { "at": 0.48, "pose": "walk", "prop": "none", "characterX": 0.42, "facing": "left", "camera": "push_in" },
+              { "at": 0.78, "pose": "celebrate", "prop": "check", "characterX": 0.5, "facing": "right", "camera": "punch_in" }
+            ]
+          },
+          "sfxCues": [
+            { "sfx": "notif-ding.wav", "at": 0.08, "volume": 0.22 }
+          ]
+        }
+      ]
+    }
+  ]
+}

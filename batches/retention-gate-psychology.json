@@ -1,0 +1,59 @@
+{
+  "niche": "psychology",
+  "shorts": [
+    {
+      "topicKey": "cringe-memory-rumination-loop",
+      "niche": "psychology",
+      "title": "Why Your Brain Replays Embarrassing Memories",
+      "description": "That cringe memory loops because your brain is trying to protect you. Here is how to close the loop. #psychology #mindset #shorts",
+      "tags": ["psychology", "rumination", "overthinking", "shorts"],
+      "hookOptions": [
+        "That cringe memory is not random.",
+        "Your brain replays embarrassing moments for a reason.",
+        "You are not stuck in the past. Your brain is trying to protect you."
+      ],
+      "selectedHook": "That cringe memory is not random.",
+      "config": {
+        "voice": "am_onyx",
+        "music": "contemplative",
+        "musicVolume": "low",
+        "captionPosition": "center",
+        "captionBackgroundColor": "#0f172a",
+        "orientation": "portrait",
+        "paddingBack": 1000
+      },
+      "scenes": [
+        {
+          "text": "That cringe memory is not random.",
+          "onScreenText": "THAT CRINGE MEMORY IS NOT RANDOM",
+          "searchTerms": ["person thinking night", "city lights bokeh"]
+        },
+        {
+          "text": "Your brain flags social mistakes as threats, then rehearses them to keep you safe.",
+          "onScreenText": "BRAIN FLAGS SOCIAL MISTAKES",
+          "searchTerms": ["anxious man portrait", "crowded street"]
+        },
+        {
+          "text": "But the rehearsal feels like danger, so the memory loops instead of fading.",
+          "onScreenText": "REHEARSAL KEEPS IT ALIVE",
+          "searchTerms": ["stressed man desk", "clock close up"]
+        },
+        {
+          "text": "Psychologists call it rumination. The fix is not to forget, but to close the loop.",
+          "onScreenText": "THE FIX: CLOSE THE LOOP",
+          "searchTerms": ["writing journal desk", "person writing notebook"]
+        },
+        {
+          "text": "Name the lesson in one sentence, then give the memory a new ending.",
+          "onScreenText": "NAME THE LESSON",
+          "searchTerms": ["writing notebook", "sunrise window"]
+        },
+        {
+          "text": "Because the memory is not random. Your brain is just trying to protect you.",
+          "onScreenText": "IT'S TRYING TO PROTECT YOU",
+          "searchTerms": ["sunrise window", "person walking city"]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "skill_name": "reels-script",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Write a 30-second Instagram Reel script for Quietly Spiraling about why someone replying 'okay.' with a period makes you spiral. Give me 3 scored hooks and a timed beat sheet ready for paint mode.",
+      "expected_output": "Reads AGENTS.md and hooks.json, runs hookscore.py on 3 distinct hooks (>=65, zero dealbreakers), runs beats.py (~22-35s, Scene 1 <=3s), and outputs 4-6 scenes with separate spoken text and <=6-word muted-first onScreenText ready for shorts-studio paint mode.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Check our existing batch batches/2026-12-04-lowpoly3d-dream-trial.json — viewers might drop off in the first 3 seconds. Score the current hooks, check the beat sheet, and rewrite Scene 1 so it hits faster.",
+      "expected_output": "Runs hookscore.py --batch and beats.py --batch on the existing JSON, identifies the >3s Scene 1 and weak frontload/stakes, and proposes 3 sharper <14-word hook rewrites verified with hookscore.py.",
+      "files": ["batches/2026-12-04-lowpoly3d-dream-trial.json"]
+    },
+    {
+      "id": 3,
+      "prompt": "I want to test a Trial Reel about mixed signals in dating vs our usual psychology explainers. Draft two hook variants for the same middle scenes so we can A/B test them.",
+      "expected_output": "Drafts one cohesive 4-6 scene Quietly Spiraling script with two distinct scored Scene 1 hook variants (verbal + on-screen) while keeping Scenes 2-5 identical, noting the DM-share trigger and Trial Reel testing setup.",
+      "files": []
+    }
+  ]
+}

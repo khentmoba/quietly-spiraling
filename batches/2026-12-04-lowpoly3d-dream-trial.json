@@ -1,0 +1,201 @@
+{
+  "shorts": [
+    {
+      "topicKey": "lowpoly3d-dream-trial",
+      "title": "She's Mad at You for Something You Did in Her Dream",
+      "description": "Waking up to a full courtroom trial over a dream you weren't even invited to. #animation #3danimation #comedy #relatable #shorts",
+      "tags": ["3d animation", "low poly", "comedy", "relatable", "shorts"],
+      "niche": "comedy-skit",
+      "visualMode": "lowpoly3d",
+      "hookOptions": [
+        "You wake up at seven a.m. and she is already mad at you.",
+        "She's been staring at you since six a.m. because of a dream.",
+        "You are currently on trial for a crime you committed in her sleep."
+      ],
+      "selectedHook": "You wake up at seven a.m. and she is already mad at you.",
+      "config": {
+        "voice": "en-US-AndrewNeural",
+        "voiceSpeed": 1,
+        "music": "chill",
+        "musicVolume": "low",
+        "captionPosition": "bottom",
+        "orientation": "portrait",
+        "paddingBack": 450,
+        "visualMode": "lowpoly3d"
+      },
+      "scenes": [
+        {
+          "text": "You wake up at seven a.m. and she is already mad at you.",
+          "onScreenText": "7 A.M. TRIAL",
+          "lowpoly": {
+            "camera": "wide",
+            "left": {
+              "expr": "angry",
+              "pose": "crossed",
+              "lookAt": "right",
+              "talking": false
+            },
+            "right": {
+              "expr": "sleeping",
+              "pose": "sleeping",
+              "lookAt": "camera",
+              "talking": false
+            }
+          }
+        },
+        {
+          "text": "You ask what you did.",
+          "onScreenText": "WHAT DID I DO",
+          "lowpoly": {
+            "camera": "close_right",
+            "left": {
+              "expr": "angry",
+              "pose": "crossed",
+              "lookAt": "right",
+              "talking": false
+            },
+            "right": {
+              "expr": "worried",
+              "pose": "rest",
+              "lookAt": "left",
+              "talking": true
+            }
+          }
+        },
+        {
+          "text": "She says you know what you did.",
+          "onScreenText": "YOU KNOW",
+          "lowpoly": {
+            "camera": "close_left",
+            "left": {
+              "expr": "angry",
+              "pose": "gesture",
+              "lookAt": "right",
+              "talking": true
+            },
+            "right": {
+              "expr": "worried",
+              "pose": "rest",
+              "lookAt": "left",
+              "talking": false
+            }
+          }
+        },
+        {
+          "text": "You definitely do not.",
+          "onScreenText": "NO IDEA",
+          "lowpoly": {
+            "camera": "close_right",
+            "left": {
+              "expr": "angry",
+              "pose": "crossed",
+              "lookAt": "right",
+              "talking": false
+            },
+            "right": {
+              "expr": "confused",
+              "pose": "rest",
+              "lookAt": "camera",
+              "talking": false
+            }
+          }
+        },
+        {
+          "text": "Turns out, you betrayed her in her dream last night.",
+          "onScreenText": "IN HER DREAM",
+          "lowpoly": {
+            "camera": "close_left",
+            "left": {
+              "expr": "angry",
+              "pose": "gesture",
+              "lookAt": "right",
+              "talking": true
+            },
+            "right": {
+              "expr": "confused",
+              "pose": "rest",
+              "lookAt": "left",
+              "talking": false
+            }
+          }
+        },
+        {
+          "text": "You point out that you were literally asleep beside her the entire time.",
+          "onScreenText": "LITERAL ALIBI",
+          "lowpoly": {
+            "camera": "close_right",
+            "left": {
+              "expr": "annoyed",
+              "pose": "crossed",
+              "lookAt": "right",
+              "talking": false
+            },
+            "right": {
+              "expr": "confused",
+              "pose": "gesture",
+              "lookAt": "left",
+              "talking": true
+            }
+          }
+        },
+        {
+          "text": "Apparently that is not the point.",
+          "onScreenText": "NOT THE POINT",
+          "lowpoly": {
+            "camera": "wide",
+            "left": {
+              "expr": "angry",
+              "pose": "crossed",
+              "lookAt": "right",
+              "talking": false
+            },
+            "right": {
+              "expr": "shocked",
+              "pose": "shrug",
+              "lookAt": "left",
+              "talking": false
+            }
+          }
+        },
+        {
+          "text": "The point is you looked way too happy doing it.",
+          "onScreenText": "TOO HAPPY",
+          "lowpoly": {
+            "camera": "close_left",
+            "left": {
+              "expr": "smug",
+              "pose": "gesture",
+              "lookAt": "right",
+              "talking": true
+            },
+            "right": {
+              "expr": "shocked",
+              "pose": "rest",
+              "lookAt": "left",
+              "talking": false
+            }
+          }
+        },
+        {
+          "text": "So now you are apologizing for a crime that never happened. Good morning.",
+          "onScreenText": "GOOD MORNING",
+          "lowpoly": {
+            "camera": "close_right",
+            "left": {
+              "expr": "smug",
+              "pose": "crossed",
+              "lookAt": "right",
+              "talking": false
+            },
+            "right": {
+              "expr": "worried",
+              "pose": "gesture",
+              "lookAt": "camera",
+              "talking": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

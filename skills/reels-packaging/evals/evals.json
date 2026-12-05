@@ -1,0 +1,20 @@
+{
+  "skill_name": "reels-packaging",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Package output/2026-12-04_lowpoly3d-dream-trial.mp4 for Instagram Reels — lint the existing .meta.json caption, rewrite it for IG without #shorts, verify the video specs, and give me a grid-safe cover brief.",
+      "expected_output": "Runs caption.py --meta on the existing file, flags #shorts/missing CTA/above-fold tags, rewrites a READY Quietly Spiraling IG caption verified with caption.py, runs ffmpeg loudness/stream check on the mp4, and outputs a Midnight Knot 3:4 grid-safe cover brief.",
+      "files": [
+        "output/2026-12-04_lowpoly3d-dream-trial.mp4",
+        "output/2026-12-04_lowpoly3d-dream-trial.meta.json"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Caption this reel about 2am fake arguments in your head and make sure it's optimized for saves and Instagram search.",
+      "expected_output": "Writes a Quietly Spiraling caption with <=125-char line 1, natural IG search keywords, one save CTA, and 3 niche hashtags below the fold, verified as VERDICT READY via caption.py.",
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "niche": "psychology",
+  "shorts": [
+    {
+      "topicKey": "stickman-intermittent-affection-chemistry",
+      "title": "Why Hot-and-Cold Texts Feel Like Chemistry",
+      "description": "Unpredictable affection triggers a dopamine loop that your brain mistakes for chemistry. #psychology #relationships #overthinking #shorts",
+      "tags": ["psychology", "relationships", "attachment", "overthinking", "shorts"],
+      "niche": "psychology",
+      "visualMode": "stickman",
+      "hookOptions": [
+        "Why do you miss someone more the second they start pulling away?",
+        "That intense chemistry you feel might just be an unpredictable texting schedule.",
+        "Nothing makes you overthink faster than someone who is warm, then suddenly distant."
+      ],
+      "selectedHook": "Why do you miss someone more the second they start pulling away?",
+      "config": {
+        "voice": "en-US-AndrewMultilingualNeural",
+        "voiceSpeed": 1,
+        "music": "chill",
+        "musicVolume": "low",
+        "captionPosition": "bottom",
+        "captionBackgroundColor": "#171717",
+        "orientation": "portrait",
+        "paddingBack": 550,
+        "visualMode": "stickman"
+      },
+      "scenes": [
+        {
+          "text": "Why do you miss someone more the second they start pulling away?",
+          "delivery": "hook",
+          "onScreenText": "THE PULL-AWAY EFFECT",
+          "animation": {
+            "pose": "panic",
+            "prop": "phone",
+            "accent": "#e5523d",
+            "motion": "draw",
+            "action": "scroll",
+            "setting": "bedroom",
+            "facing": "right",
+            "characterX": 0.34,
+            "partner": {
+              "pose": "walk",
+              "characterX": 0.74,
+              "facing": "left",
+              "variant": "ghost",
+              "label": "THEM"
+            },
+            "beats": [
+              { "at": 0, "pose": "think", "prop": "phone", "characterX": 0.34 },
+              { "at": 0.45, "pose": "panic", "prop": "phone", "characterX": 0.38 },
+              { "at": 0.78, "pose": "run", "prop": "speech", "characterX": 0.44 }
+            ]
+          }
+        },
+        {
+          "text": "When affection is consistent, your nervous system relaxes. It feels safe, even boring.",
+          "delivery": "serious",
+          "onScreenText": "CONSISTENCY FEELS QUIET",
+          "animation": {
+            "pose": "idle",
+            "prop": "none",
+            "accent": "#3c8b5a",
+            "motion": "draw",
+            "action": "idle",
+            "setting": "room",
+            "facing": "right",
+            "characterX": 0.36,
+            "partner": {
+              "pose": "idle",
+              "characterX": 0.7,
+              "facing": "left",
+              "variant": "ghost",
+              "label": "THEM"
+            },
+            "beats": [
+              { "at": 0, "pose": "idle", "prop": "none", "characterX": 0.36 },
+              { "at": 0.5, "pose": "shrug", "prop": "speech", "characterX": 0.38 }
+            ]
+          }
+        },
+        {
+          "text": "When they go hot and cold, your brain treats every reply like a jackpot.",
+          "delivery": "punch",
+          "onScreenText": "INTERMITTENT REWARD LOOP",
+          "animation": {
+            "pose": "explain",
+            "prop": "brain",
+            "accent": "#e6b94d",
+            "motion": "pop",
+            "action": "explain",
+            "setting": "mind",
+            "facing": "right",
+            "characterX": 0.38,
+            "beats": [
+              { "at": 0, "pose": "explain", "prop": "brain", "characterX": 0.38 },
+              { "at": 0.45, "pose": "point", "prop": "brain", "characterX": 0.42 },
+              { "at": 0.78, "pose": "celebrate", "prop": "speech", "characterX": 0.46 }
+            ]
+          }
+        },
+        {
+          "text": "Unpredictability spikes dopamine, and your brain mistakes that anxiety for deep chemistry.",
+          "delivery": "serious",
+          "onScreenText": "ANXIETY != CHEMISTRY",
+          "animation": {
+            "pose": "think",
+            "prop": "loop",
+            "accent": "#2f6f9d",
+            "motion": "draw",
+            "action": "ruminate",
+            "setting": "mind",
+            "facing": "right",
+            "characterX": 0.38,
+            "beats": [
+              { "at": 0, "pose": "think", "prop": "loop", "characterX": 0.36 },
+              { "at": 0.5, "pose": "facepalm", "prop": "brain", "characterX": 0.42 },
+              { "at": 0.8, "pose": "think", "prop": "loop", "characterX": 0.4 }
+            ]
+          }
+        },
+        {
+          "text": "Notice the pattern: you aren't chasing them, you're chasing the relief of a text back.",
+          "delivery": "warm",
+          "onScreenText": "CHASING RELIEF, NOT THEM",
+          "animation": {
+            "pose": "explain",
+            "prop": "phone",
+            "accent": "#e6b94d",
+            "motion": "draw",
+            "action": "drop",
+            "setting": "room",
+            "facing": "right",
+            "characterX": 0.36,
+            "partner": {
+              "pose": "shrug",
+              "characterX": 0.72,
+              "facing": "left",
+              "variant": "ghost",
+              "label": "THEM"
+            },
+            "beats": [
+              { "at": 0, "pose": "point", "prop": "phone", "characterX": 0.36 },
+              { "at": 0.5, "pose": "explain", "prop": "speech", "characterX": 0.42 },
+              { "at": 0.8, "pose": "idle", "prop": "none", "characterX": 0.42 }
+            ]
+          }
+        },
+        {
+          "text": "Real connection shouldn't feel like a slot machine. Save your energy for someone steady.",
+          "delivery": "punch",
+          "onScreenText": "NOT A SLOT MACHINE",
+          "animation": {
+            "pose": "shrug",
+            "prop": "phone",
+            "accent": "#3c8b5a",
+            "motion": "loop",
+            "action": "shrug",
+            "setting": "bedroom",
+            "facing": "right",
+            "characterX": 0.42,
+            "beats": [
+              { "at": 0, "pose": "explain", "prop": "phone", "characterX": 0.4 },
+              { "at": 0.55, "pose": "celebrate", "prop": "none", "characterX": 0.45 }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

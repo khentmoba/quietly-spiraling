@@ -1,0 +1,159 @@
+{
+  "niche": "psychology",
+  "shorts": [
+    {
+      "topicKey": "stickman-procrastination-relief-loop",
+      "title": "Why a 5-Minute Task Takes 3 Days to Start",
+      "description": "Procrastination isn't laziness. It's emotional avoidance rewarded by instant relief. #psychology #procrastination #focus #shorts",
+      "tags": ["psychology", "procrastination", "focus", "shorts"],
+      "niche": "psychology",
+      "visualMode": "stickman",
+      "hookOptions": [
+        "Why does a five-minute task take three days just to start?",
+        "Procrastination isn't laziness, it's your brain escaping discomfort for a cheap hit of relief.",
+        "The second you say 'I'll do it tomorrow,' you train your brain to stall faster."
+      ],
+      "selectedHook": "Why does a five-minute task take three days just to start?",
+      "config": {
+        "voice": "en-US-AndrewMultilingualNeural",
+        "voiceSpeed": 1,
+        "music": "chill",
+        "musicVolume": "low",
+        "captionPosition": "bottom",
+        "captionBackgroundColor": "#171717",
+        "orientation": "portrait",
+        "paddingBack": 550,
+        "visualMode": "stickman"
+      },
+      "scenes": [
+        {
+          "text": "Why does a five-minute task take three days just to start?",
+          "delivery": "hook",
+          "onScreenText": "5 MINUTES / 3 DAYS",
+          "animation": {
+            "pose": "panic",
+            "prop": "clock",
+            "accent": "#e5523d",
+            "motion": "draw",
+            "action": "panic",
+            "setting": "room",
+            "facing": "right",
+            "characterX": 0.4,
+            "beats": [
+              { "at": 0, "pose": "panic", "prop": "clock", "characterX": 0.4 },
+              { "at": 0.45, "pose": "facepalm", "prop": "clock", "characterX": 0.42 },
+              { "at": 0.78, "pose": "shrug", "prop": "question", "characterX": 0.44 }
+            ]
+          }
+        },
+        {
+          "text": "You stare at one email, grab your phone, and suddenly an hour is gone.",
+          "delivery": "punch",
+          "onScreenText": "THE AVOIDANCE DETOUR",
+          "animation": {
+            "pose": "think",
+            "prop": "phone",
+            "accent": "#2f6f9d",
+            "motion": "draw",
+            "action": "scroll",
+            "setting": "room",
+            "facing": "right",
+            "characterX": 0.38,
+            "beats": [
+              { "at": 0, "pose": "think", "prop": "phone", "characterX": 0.38 },
+              { "at": 0.48, "pose": "walk", "prop": "phone", "characterX": 0.46 },
+              { "at": 0.78, "pose": "panic", "prop": "clock", "characterX": 0.44 }
+            ]
+          }
+        },
+        {
+          "text": "It's not laziness. Your brain isn't dodging the work, it's dodging the uncomfortable feeling of starting.",
+          "delivery": "serious",
+          "onScreenText": "EMOTIONAL AVOIDANCE",
+          "animation": {
+            "pose": "explain",
+            "prop": "brain",
+            "accent": "#e6b94d",
+            "motion": "draw",
+            "action": "explain",
+            "setting": "mind",
+            "facing": "right",
+            "characterX": 0.36,
+            "partner": {
+              "pose": "panic",
+              "characterX": 0.7,
+              "facing": "left",
+              "variant": "ghost",
+              "label": "STRESS"
+            },
+            "beats": [
+              { "at": 0, "pose": "explain", "prop": "brain", "characterX": 0.36 },
+              { "at": 0.5, "pose": "point", "prop": "brain", "characterX": 0.4 },
+              { "at": 0.8, "pose": "explain", "prop": "heart", "characterX": 0.38 }
+            ]
+          }
+        },
+        {
+          "text": "And the second you say, 'I'll do it tomorrow,' you get instant relief, training your brain to stall again.",
+          "delivery": "serious",
+          "onScreenText": "RELIEF FEEDS THE LOOP",
+          "animation": {
+            "pose": "shrug",
+            "prop": "calendar",
+            "accent": "#e5523d",
+            "motion": "draw",
+            "action": "ruminate",
+            "setting": "mind",
+            "facing": "right",
+            "characterX": 0.42,
+            "beats": [
+              { "at": 0, "pose": "shrug", "prop": "calendar", "characterX": 0.38 },
+              { "at": 0.48, "pose": "celebrate", "prop": "phone", "characterX": 0.46 },
+              { "at": 0.8, "pose": "think", "prop": "loop", "characterX": 0.42 }
+            ]
+          }
+        },
+        {
+          "text": "Shrink the start, not the task. Tell yourself you'll do sixty ugly seconds, then you're allowed to quit.",
+          "delivery": "punch",
+          "onScreenText": "60 UGLY SECONDS",
+          "animation": {
+            "pose": "explain",
+            "prop": "arrow",
+            "accent": "#3c8b5a",
+            "motion": "draw",
+            "action": "explain",
+            "setting": "room",
+            "facing": "right",
+            "characterX": 0.4,
+            "beats": [
+              { "at": 0, "pose": "explain", "prop": "arrow", "characterX": 0.4 },
+              { "at": 0.5, "pose": "point", "prop": "check", "characterX": 0.45 },
+              { "at": 0.82, "pose": "celebrate", "prop": "check", "characterX": 0.48 }
+            ]
+          }
+        },
+        {
+          "text": "Once you cross that first minute, momentum takes over, so why wait three days?",
+          "delivery": "hook",
+          "onScreenText": "JUST START ONE MINUTE",
+          "animation": {
+            "pose": "run",
+            "prop": "clock",
+            "accent": "#e5523d",
+            "motion": "loop",
+            "action": "loop",
+            "setting": "room",
+            "facing": "right",
+            "characterX": 0.38,
+            "beats": [
+              { "at": 0, "pose": "run", "prop": "clock", "characterX": 0.38 },
+              { "at": 0.52, "pose": "explain", "prop": "loop", "characterX": 0.44 },
+              { "at": 0.82, "pose": "point", "prop": "clock", "characterX": 0.42 }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

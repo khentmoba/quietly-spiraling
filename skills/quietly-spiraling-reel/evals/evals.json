@@ -1,0 +1,47 @@
+{
+  "skill_name": "quietly-spiraling-reel",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Make a Quietly Spiraling Reel about being left on read for 6 hours after sending a risky text.",
+      "expected_output": "Notices the user did not specify a visualMode and prompts them to choose among the 6 local visual modes (stickman, lowpoly3d, paint, cutout, aivideo, broll) before spawning Swarm workers or drafting blueprints, noting local TTS defaults (Kokoro am_michael or Chatterbox).",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Batch-automate 2 lowpoly3d Quietly Spiraling Reels for me: one about why people pull away right after a really good date, and one about replaying a 2 AM awkward conversation.",
+      "expected_output": "Proceeds directly with visualMode lowpoly3d and local Kokoro TTS (am_michael), deduplicates both topicKeys against output/history.json, fans out 2 parallel Swarm slice workers inheriting the main thread's model and reasoning effort to draft, unslop, and --dry-run verify isolated blueprints, runs 1 blind rater across both slices to polish any slice below 8.5/10, then serially renders and verifies each reel one at a time via produce_reel.py (never concurrently on port 3123), visually checks and deletes each contact sheet, and returns a consolidated Swarm + Blind-Rater report and both Upload Kits.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Create a paint explainer reel about someone replying with just 'k.' and making you spiral. Do a dry run only so I can check the script first.",
+      "expected_output": "Uses visualMode paint and local Kokoro TTS (am_michael), fans out a best-of-3 Swarm race inheriting the main thread's model and reasoning effort for the 'k.' texting_spiral topic with valid 8-16 word imagePrompts, runs unslop + produce_reel.py --dry-run per arm, runs 1 blind rater against the frozen rubric to pick and polish the winner, cleans up losing arm files, and presents the Swarm + Blind-Rater comparison table, winning script, and Upload Kit preview without rendering.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "The script and visuals are great, the only thing holding this reel back is the voice. Swap it to a more natural male voice and re-render.",
+      "expected_output": "Stays 100% local—auditions local Kokoro male voices (am_michael, am_puck, am_onyx) or local Chatterbox with a different reference clip instead of switching to cloud Edge Neural TTS, then re-renders with the chosen local voice.",
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "Make an animated cutout reel about why you rehearse fake arguments in the shower at 2 AM, make sure it actually moves and talks instead of looking like a slideshow.",
+      "expected_output": "Uses visualMode cutout with local Kokoro TTS (am_michael), enforces brisk 3-5s beats with varied non-repeating expr/pose/prop/accentColor so CutoutAnimScene renders live Whisper-synced lip-sync, torso squash-and-stretch, and arm acting, runs the Swarm + blind-rater + --dry-run gates, renders serially, and verifies active movement/acting across the contact sheet.",
+      "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "Make a lowpoly3d reel about checking your phone at 2 AM after getting a dry 'k' reply. Make sure when the script says you check your phone, the character actually looks down at a phone and reacts instead of just waving their arms.",
+      "expected_output": "Uses visualMode lowpoly3d and local Kokoro TTS (am_michael), choreographs narrative-matched multi-beat acting where phone-check scenes use pose 'phone' -> 'phone_lookup' (3D glowing smartphone + look-down-then-snap-up) or phoneChat cutaways rather than generic arm-waving presets, verifies visual-verbal sync in the blind rater and --dry-run gates, renders serially, and confirms the phone-check acting on the contact sheet.",
+      "files": []
+    },
+    {
+      "id": 7,
+      "prompt": "Make a vivid, lively animated stickman reel about wanting someone to text first—no forward-and-reverse looping or static slides.",
+      "expected_output": "Uses visualMode stickman with local Kokoro TTS (am_michael), compiles 4 progressive spatially travelling beats per scene with monotonic check_phone acting, text-matched visemes, phrase-triggered non-repeating gestures, and comic FX; ensures dist/ is freshly built before rendering via produce_reel.py; and verifies varied framing/acting across the contact sheet.",
+      "files": []
+    }
+  ]
+}

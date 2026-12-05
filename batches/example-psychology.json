@@ -1,0 +1,95 @@
+{
+  "niche": "dark-psychology-and-human-behavior",
+  "shorts": [
+    {
+      "topicKey": "zeigarnik-effect-unfinished-tasks",
+      "niche": "psychology",
+      "title": "Why Your Brain Can't Stop Thinking About Unfinished Things",
+      "description": "The Zeigarnik Effect explains why unfinished tasks haunt your mind while completed ones vanish. #psychology #mindset #shorts",
+      "tags": ["psychology", "zeigarnik effect", "human behavior", "shorts"],
+      "config": {
+        "voice": "am_onyx",
+        "music": "contemplative",
+        "musicVolume": "low",
+        "captionPosition": "center",
+        "captionBackgroundColor": "#0f172a",
+        "orientation": "portrait",
+        "paddingBack": 1000
+      },
+      "scenes": [
+        {
+          "text": "Ever notice how a song stuck in your head is almost always just one unfinished verse?",
+          "searchTerms": ["person thinking night", "headphones dark room", "city lights bokeh"]
+        },
+        {
+          "text": "Psychologist Bluma Zeigarnik noticed waiters remembered complex unpaid orders perfectly, yet forgot them seconds after the bill was paid.",
+          "searchTerms": ["restaurant waiter busy", "writing notes cafe", "clock ticking close up"]
+        },
+        {
+          "text": "Your brain treats open loops like active alarms. Close the loop by writing down the exact next step, and your mind finally lets it go.",
+          "searchTerms": ["writing notebook desk", "calm sunrise window", "peaceful focus workspace"]
+        }
+      ]
+    },
+    {
+      "topicKey": "spotlight-effect-social-anxiety",
+      "niche": "psychology",
+      "title": "The Psychological Trick That Instantly Kills Social Anxiety",
+      "description": "You think everyone noticed that awkward moment. Research proves almost nobody did. #psychology #socialskills #shorts",
+      "tags": ["psychology", "spotlight effect", "confidence", "shorts"],
+      "config": {
+        "voice": "am_onyx",
+        "music": "chill",
+        "musicVolume": "low",
+        "captionPosition": "center",
+        "captionBackgroundColor": "#1e293b",
+        "orientation": "portrait",
+        "paddingBack": 1000
+      },
+      "scenes": [
+        {
+          "text": "Walk into a room in an embarrassing shirt and you feel like every single pair of eyes is locked on you.",
+          "searchTerms": ["crowd walking city", "person looking nervous", "street pedestrians"]
+        },
+        {
+          "text": "Cornell researchers tested this. Participants guessed half the room noticed their loud shirt. In reality, fewer than one in four did.",
+          "searchTerms": ["university lecture hall", "group people talking", "students hallway"]
+        },
+        {
+          "text": "It is called the Spotlight Effect. Everyone else is too busy starring in their own movie to obsess over yours.",
+          "searchTerms": ["confident person walking", "city skyline sunset", "smiling portrait"]
+        }
+      ]
+    },
+    {
+      "topicKey": "ben-franklin-effect-likability",
+      "niche": "psychology",
+      "title": "Ask Someone for a Small Favor to Make Them Like You More",
+      "description": "The Ben Franklin Effect flips normal social advice upside down. #psychology #communication #shorts",
+      "tags": ["psychology", "ben franklin effect", "charisma", "shorts"],
+      "config": {
+        "voice": "am_onyx",
+        "music": "hopeful",
+        "musicVolume": "low",
+        "captionPosition": "center",
+        "captionBackgroundColor": "#111827",
+        "orientation": "portrait",
+        "paddingBack": 1000
+      },
+      "scenes": [
+        {
+          "text": "If someone dislikes you, doing them a favor might not win them over. Asking them for a tiny favor will.",
+          "searchTerms": ["two people talking coffee", "handshake office", "conversation cafe"]
+        },
+        {
+          "text": "Benjamin Franklin won over a bitter political rival simply by asking to borrow a rare book from his library.",
+          "searchTerms": ["vintage library books", "antique desk reading", "old book pages"]
+        },
+        {
+          "text": "When someone helps you, their brain resolves the mismatch by deciding they must like you. Try it with a small, easy ask.",
+          "searchTerms": ["friends laughing coffee", "smiling handshake", "warm sunlight portrait"]
+        }
+      ]
+    }
+  ]
+}

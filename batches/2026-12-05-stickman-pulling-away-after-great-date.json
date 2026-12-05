@@ -1,0 +1,309 @@
+{
+  "shorts": [
+    {
+      "topicKey": "stickman-pulling-away-after-great-date",
+      "title": "Avoidant Attachment: Why They Pull Away After Great Dates",
+      "description": "You had an amazing night together, and suddenly they act like you are a stranger.\n\nAvoidant attachment triggers proximity panic when closeness feels too real, making them pull away right after a great connection.\n\nSend this to someone who got hit with the cold shoulder after a great date.\n\n#avoidantattachment #relationshippsychology #overthinking",
+      "tags": [
+        "avoidantattachment",
+        "relationshippsychology",
+        "overthinking"
+      ],
+      "hookOptions": [
+        "You have 1 amazing date and they go ice cold for 3 days.",
+        "Why do avoidant people pull away right after your best night together?",
+        "You get close for 1 night and by morning they act like strangers."
+      ],
+      "selectedHook": "You have 1 amazing date and they go ice cold for 3 days.",
+      "config": {
+        "voice": "chatterbox",
+        "voiceSpeed": 1,
+        "music": "chill",
+        "musicVolume": "low",
+        "captionPosition": "bottom",
+        "captionBackgroundColor": "#e5523d",
+        "orientation": "portrait",
+        "paddingBack": 500,
+        "visualMode": "stickman"
+      },
+      "scenes": [
+        {
+          "text": "You have 1 amazing date and they go ice cold for 3 days.",
+          "onScreenText": "GREAT NIGHT, COLD MORNING",
+          "animation": {
+            "setting": "room",
+            "motion": "pop",
+            "action": "argue",
+            "pose": "point",
+            "prop": "speech",
+            "accent": "#e5523d",
+            "camera": "punch_in",
+            "partner": {
+              "pose": "shrug",
+              "prop": "none",
+              "characterX": 0.74,
+              "facing": "left",
+              "variant": "solid",
+              "label": "THEM"
+            },
+            "beats": [
+              {
+                "at": 0,
+                "pose": "idle",
+                "prop": "none",
+                "characterX": 0.3,
+                "facing": "right",
+                "camera": "wide"
+              },
+              {
+                "at": 0.35,
+                "pose": "point",
+                "prop": "speech",
+                "characterX": 0.34,
+                "facing": "right",
+                "camera": "punch_in"
+              },
+              {
+                "at": 0.72,
+                "pose": "panic",
+                "prop": "clock",
+                "characterX": 0.32,
+                "facing": "right",
+                "camera": "shake"
+              }
+            ]
+          },
+          "sfxCues": [
+            {
+              "sfx": "thud.wav",
+              "at": 0.06,
+              "volume": 0.26
+            }
+          ]
+        },
+        {
+          "text": "Suddenly the replies get shorter, the warmth disappears, and you start wondering what the hell you ruined.",
+          "onScreenText": "WHAT DID I RUIN?",
+          "animation": {
+            "setting": "bedroom",
+            "motion": "pop",
+            "action": "pace",
+            "pose": "think",
+            "prop": "phone",
+            "accent": "#e5523d",
+            "camera": "push_in",
+            "beats": [
+              {
+                "at": 0,
+                "pose": "idle",
+                "prop": "phone",
+                "characterX": 0.44,
+                "facing": "right",
+                "camera": "wide"
+              },
+              {
+                "at": 0.4,
+                "pose": "think",
+                "prop": "phone",
+                "characterX": 0.52,
+                "facing": "left",
+                "camera": "push_in"
+              },
+              {
+                "at": 0.75,
+                "pose": "facepalm",
+                "prop": "phone",
+                "characterX": 0.48,
+                "facing": "right",
+                "camera": "close_up"
+              }
+            ]
+          },
+          "sfx": "swish-1.wav"
+        },
+        {
+          "text": "It is called proximity panic. When real closeness hits, an avoidant brain treats intimacy like a trap.",
+          "onScreenText": "PROXIMITY PANIC",
+          "animation": {
+            "setting": "mind",
+            "motion": "pop",
+            "action": "ruminate",
+            "pose": "explain",
+            "prop": "brain",
+            "accent": "#e6b94d",
+            "camera": "close_up",
+            "beats": [
+              {
+                "at": 0,
+                "pose": "explain",
+                "prop": "brain",
+                "characterX": 0.45,
+                "facing": "right",
+                "camera": "close_up"
+              },
+              {
+                "at": 0.45,
+                "pose": "think",
+                "prop": "loop",
+                "characterX": 0.5,
+                "facing": "right",
+                "camera": "push_in"
+              },
+              {
+                "at": 0.78,
+                "pose": "panic",
+                "prop": "loop",
+                "characterX": 0.54,
+                "facing": "left",
+                "camera": "shake"
+              }
+            ]
+          },
+          "sfx": "swish-2.wav"
+        },
+        {
+          "text": "So you panic and chase harder for reassurance, which only makes them pull away even faster.",
+          "onScreenText": "CHASE = MORE DISTANCE",
+          "animation": {
+            "setting": "mind",
+            "motion": "pop",
+            "action": "argue",
+            "pose": "point",
+            "prop": "mirror",
+            "accent": "#e5523d",
+            "camera": "shake",
+            "partner": {
+              "pose": "think",
+              "prop": "none",
+              "characterX": 0.74,
+              "facing": "left",
+              "variant": "ghost",
+              "label": "YOUR ANXIETY"
+            },
+            "beats": [
+              {
+                "at": 0,
+                "pose": "point",
+                "prop": "speech",
+                "characterX": 0.28,
+                "facing": "right",
+                "camera": "wide"
+              },
+              {
+                "at": 0.4,
+                "pose": "panic",
+                "prop": "clock",
+                "characterX": 0.34,
+                "facing": "right",
+                "camera": "shake"
+              },
+              {
+                "at": 0.74,
+                "pose": "facepalm",
+                "prop": "none",
+                "characterX": 0.32,
+                "facing": "right",
+                "camera": "punch_in"
+              }
+            ]
+          },
+          "sfx": "swish-3.wav"
+        },
+        {
+          "text": "They did not lose interest overnight. Their nervous system just freaked out because the connection felt too real.",
+          "onScreenText": "CONNECTION FELT TOO REAL",
+          "animation": {
+            "setting": "street",
+            "motion": "pop",
+            "action": "pace",
+            "pose": "walk",
+            "prop": "coffee",
+            "accent": "#e6b94d",
+            "camera": "wide",
+            "partner": {
+              "pose": "shrug",
+              "prop": "coffee",
+              "characterX": 0.74,
+              "facing": "left",
+              "variant": "solid",
+              "label": "THEM"
+            },
+            "beats": [
+              {
+                "at": 0,
+                "pose": "shrug",
+                "prop": "none",
+                "characterX": 0.3,
+                "facing": "right",
+                "camera": "wide"
+              },
+              {
+                "at": 0.5,
+                "pose": "walk",
+                "prop": "coffee",
+                "characterX": 0.44,
+                "facing": "right",
+                "camera": "push_in"
+              },
+              {
+                "at": 0.8,
+                "pose": "explain",
+                "prop": "check",
+                "characterX": 0.5,
+                "facing": "right",
+                "camera": "punch_in"
+              }
+            ]
+          },
+          "sfxCues": [
+            {
+              "sfx": "notif-ding.wav",
+              "at": 0.1,
+              "volume": 0.22
+            }
+          ]
+        },
+        {
+          "text": "Stop blaming yourself for their fear of closeness. Match their energy and let them come back on their own.",
+          "onScreenText": "STOP CHASING THEM",
+          "animation": {
+            "setting": "room",
+            "motion": "pop",
+            "action": "drop",
+            "pose": "explain",
+            "prop": "check",
+            "accent": "#22c55e",
+            "camera": "push_in",
+            "beats": [
+              {
+                "at": 0,
+                "pose": "explain",
+                "prop": "none",
+                "characterX": 0.46,
+                "facing": "right",
+                "camera": "wide"
+              },
+              {
+                "at": 0.52,
+                "pose": "shrug",
+                "prop": "none",
+                "characterX": 0.48,
+                "facing": "right",
+                "camera": "push_in"
+              },
+              {
+                "at": 0.78,
+                "pose": "celebrate",
+                "prop": "check",
+                "characterX": 0.5,
+                "facing": "right",
+                "camera": "punch_in"
+              }
+            ]
+          },
+          "sfx": "pop.wav"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "poses": [
+    "idle",
+    "think",
+    "panic",
+    "point",
+    "walk",
+    "run",
+    "shrug",
+    "celebrate",
+    "facepalm",
+    "explain"
+  ],
+  "props": [
+    "none",
+    "brain",
+    "phone",
+    "clock",
+    "speech",
+    "heart",
+    "question",
+    "check",
+    "arrow",
+    "calendar",
+    "coffee",
+    "bed",
+    "mirror",
+    "money",
+    "social",
+    "loop"
+  ],
+  "actions": [
+    "idle",
+    "argue",
+    "scroll",
+    "check_phone",
+    "ruminate",
+    "explain",
+    "drop",
+    "panic",
+    "celebrate",
+    "facepalm",
+    "shrug",
+    "pace",
+    "loop"
+  ],
+  "settings": [
+    "none",
+    "bedroom",
+    "room",
+    "mind",
+    "street"
+  ],
+  "facings": [
+    "left",
+    "right"
+  ],
+  "cameras": [
+    "wide",
+    "push_in",
+    "punch_in",
+    "shake",
+    "close_up"
+  ],
+  "motions": [
+    "draw",
+    "pop",
+    "slide",
+    "loop"
+  ],
+  "variants": [
+    "solid",
+    "ghost"
+  ]
+}

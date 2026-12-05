@@ -1,0 +1,182 @@
+{
+  "niche": "psychology",
+  "shorts": [
+    {
+      "topicKey": "stickman-2am-argument-animated",
+      "title": "The 2 A.M. Argument Your Brain Keeps Replaying",
+      "description": "Your brain rehearses a conversation that never happened, then treats the rehearsal like evidence. #psychology #overthinking #shorts",
+      "tags": ["psychology", "overthinking", "rumination", "shorts"],
+      "niche": "psychology",
+      "visualMode": "stickman",
+      "hookOptions": [
+        "It's 2 a.m., and your brain is arguing with someone who isn't there.",
+        "That 2 a.m. argument is not preparation. It is rehearsal.",
+        "You are losing sleep to a conversation that never happened."
+      ],
+      "selectedHook": "It's 2 a.m., and your brain is arguing with someone who isn't there.",
+      "config": {
+        "voice": "en-US-GuyNeural",
+        "voiceSpeed": 1,
+        "music": "chill",
+        "musicVolume": "low",
+        "captionPosition": "bottom",
+        "captionBackgroundColor": "#171717",
+        "orientation": "portrait",
+        "paddingBack": 550,
+        "visualMode": "stickman"
+      },
+      "scenes": [
+        {
+          "text": "It's 2 a.m... why are you still arguing with someone who isn't even here?",
+          "delivery": "hook",
+          "onScreenText": "2 A.M. / NO ONE THERE",
+          "animation": {
+            "pose": "panic",
+            "prop": "clock",
+            "accent": "#e5523d",
+            "motion": "draw",
+            "action": "argue",
+            "setting": "bedroom",
+            "facing": "right",
+            "characterX": 0.38,
+            "partner": {
+              "pose": "point",
+              "characterX": 0.72,
+              "facing": "left",
+              "variant": "ghost",
+              "label": "THEM"
+            },
+            "beats": [
+              { "at": 0, "pose": "panic", "prop": "clock", "characterX": 0.38 },
+              {
+                "at": 0.45,
+                "pose": "point",
+                "prop": "speech",
+                "characterX": 0.42
+              },
+              {
+                "at": 0.76,
+                "pose": "shrug",
+                "prop": "clock",
+                "characterX": 0.46
+              }
+            ]
+          }
+        },
+        {
+          "text": "You replay the whole thing, and suddenly, you've got the perfect comeback!",
+          "delivery": "punch",
+          "onScreenText": "THE PERFECT COMEBACK",
+          "animation": {
+            "pose": "point",
+            "prop": "speech",
+            "accent": "#2f6f9d",
+            "motion": "draw",
+            "action": "argue",
+            "setting": "mind",
+            "facing": "right",
+            "characterX": 0.32,
+            "partner": {
+              "pose": "point",
+              "characterX": 0.72,
+              "facing": "left",
+              "variant": "ghost",
+              "label": "THEM"
+            },
+            "beats": [
+              { "at": 0, "pose": "point", "characterX": 0.32 },
+              { "at": 0.48, "pose": "explain", "characterX": 0.36 },
+              { "at": 0.78, "pose": "point", "characterX": 0.4 }
+            ]
+          }
+        },
+        {
+          "text": "Here's the catch... your brain can't tell that fake argument apart from real danger.",
+          "delivery": "serious",
+          "onScreenText": "THREAT SYSTEM, NOT TRUTH",
+          "animation": {
+            "pose": "explain",
+            "prop": "brain",
+            "accent": "#e6b94d",
+            "motion": "draw",
+            "action": "explain",
+            "setting": "mind",
+            "facing": "right",
+            "characterX": 0.38,
+            "beats": [
+              { "at": 0, "pose": "explain", "characterX": 0.38 },
+              { "at": 0.52, "pose": "point", "characterX": 0.42 },
+              { "at": 0.8, "pose": "explain", "characterX": 0.4 }
+            ]
+          }
+        },
+        {
+          "text": "So you keep rehearsing—and every replay makes it feel more real.",
+          "delivery": "serious",
+          "onScreenText": "REHEARSAL FEEDS THE LOOP",
+          "animation": {
+            "pose": "think",
+            "prop": "loop",
+            "accent": "#e5523d",
+            "motion": "draw",
+            "action": "ruminate",
+            "setting": "mind",
+            "facing": "right",
+            "characterX": 0.42,
+            "beats": [
+              { "at": 0, "pose": "think", "characterX": 0.36 },
+              { "at": 0.5, "pose": "walk", "characterX": 0.52 },
+              { "at": 0.8, "pose": "think", "characterX": 0.42 }
+            ]
+          }
+        },
+        {
+          "text": "Call it out. This is a rehearsal, not a warning... drop it.",
+          "delivery": "punch",
+          "onScreenText": "NAME IT. DROP IT.",
+          "animation": {
+            "pose": "explain",
+            "prop": "loop",
+            "accent": "#3c8b5a",
+            "motion": "draw",
+            "action": "drop",
+            "setting": "room",
+            "facing": "right",
+            "characterX": 0.42,
+            "beats": [
+              { "at": 0, "pose": "explain", "characterX": 0.42 },
+              { "at": 0.62, "pose": "celebrate", "characterX": 0.46 }
+            ]
+          }
+        },
+        {
+          "text": "You can't lose a fight that never happened—so why keep replaying it?",
+          "delivery": "hook",
+          "onScreenText": "NEVER HAPPENED",
+          "animation": {
+            "pose": "shrug",
+            "prop": "clock",
+            "accent": "#e5523d",
+            "motion": "loop",
+            "action": "loop",
+            "setting": "bedroom",
+            "facing": "right",
+            "characterX": 0.4,
+            "partner": {
+              "pose": "shrug",
+              "characterX": 0.72,
+              "facing": "left",
+              "variant": "ghost",
+              "label": "THEM"
+            },
+            "beats": [
+              { "at": 0, "pose": "shrug", "characterX": 0.4 },
+              { "at": 0.54, "pose": "explain", "characterX": 0.44 },
+              { "at": 0.8, "pose": "shrug", "characterX": 0.42 }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

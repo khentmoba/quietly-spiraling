@@ -1,0 +1,163 @@
+{
+  "shorts": [
+    {
+      "topicKey": "lowpoly3d-movie-scroll",
+      "title": "Spending 45 Minutes Picking a Movie While Your Food Gets Cold",
+      "description": "Forty-five minutes of scrolling just to rewatch a sitcom from 2012. #3danimation #comedy #relatable #shorts",
+      "tags": ["3d animation", "low poly", "comedy", "relatable", "shorts"],
+      "niche": "comedy-skit",
+      "visualMode": "lowpoly3d",
+      "hookOptions": [
+        "Your food is hot, and you refuse to eat until you pick a movie.",
+        "Forty-five minutes of scrolling just to watch the exact same show again.",
+        "You have ten thousand movies available and somehow nothing to watch."
+      ],
+      "selectedHook": "Your food is hot, and you refuse to eat until you pick a movie.",
+      "config": {
+        "voice": "en-US-AndrewNeural",
+        "voiceSpeed": 1,
+        "music": "chill",
+        "musicVolume": "low",
+        "captionPosition": "bottom",
+        "orientation": "portrait",
+        "paddingBack": 450,
+        "visualMode": "lowpoly3d"
+      },
+      "scenes": [
+        {
+          "text": "Your food is hot, and you refuse to eat until you pick a movie.",
+          "onScreenText": "DINNER RULE",
+          "lowpoly": {
+            "camera": "wide",
+            "left": {
+              "expr": "neutral",
+              "pose": "rest",
+              "lookAt": "camera",
+              "talking": false
+            },
+            "right": {
+              "expr": "smug",
+              "pose": "gesture",
+              "lookAt": "camera",
+              "talking": true
+            }
+          }
+        },
+        {
+          "text": "You scroll past a thriller. Too stressful.",
+          "onScreenText": "TOO STRESSFUL",
+          "lowpoly": {
+            "camera": "close_right",
+            "left": {
+              "expr": "neutral",
+              "pose": "rest",
+              "lookAt": "camera",
+              "talking": false
+            },
+            "right": {
+              "expr": "worried",
+              "pose": "gesture",
+              "lookAt": "left",
+              "talking": true
+            }
+          }
+        },
+        {
+          "text": "A documentary. Way too much effort.",
+          "onScreenText": "TOO MUCH EFFORT",
+          "lowpoly": {
+            "camera": "close_left",
+            "left": {
+              "expr": "annoyed",
+              "pose": "crossed",
+              "lookAt": "right",
+              "talking": true
+            },
+            "right": {
+              "expr": "neutral",
+              "pose": "rest",
+              "lookAt": "camera",
+              "talking": false
+            }
+          }
+        },
+        {
+          "text": "A brand new comedy. Looks suspiciously unfunny.",
+          "onScreenText": "SUSPICIOUS",
+          "lowpoly": {
+            "camera": "close_right",
+            "left": {
+              "expr": "annoyed",
+              "pose": "crossed",
+              "lookAt": "right",
+              "talking": false
+            },
+            "right": {
+              "expr": "confused",
+              "pose": "shrug",
+              "lookAt": "left",
+              "talking": true
+            }
+          }
+        },
+        {
+          "text": "Now it has been forty-five minutes and your dinner is ice cold.",
+          "onScreenText": "45 MINUTES LATER",
+          "lowpoly": {
+            "camera": "wide",
+            "left": {
+              "expr": "shocked",
+              "pose": "hands_up",
+              "lookAt": "right",
+              "talking": false
+            },
+            "right": {
+              "expr": "worried",
+              "pose": "rest",
+              "lookAt": "down",
+              "talking": false
+            }
+          }
+        },
+        {
+          "text": "So you panic and put on the exact same sitcom you have seen six times.",
+          "onScreenText": "SAME SITCOM",
+          "lowpoly": {
+            "camera": "close_left",
+            "left": {
+              "expr": "smug",
+              "pose": "gesture",
+              "lookAt": "right",
+              "talking": true
+            },
+            "right": {
+              "expr": "worried",
+              "pose": "rest",
+              "lookAt": "left",
+              "talking": false
+            }
+          }
+        },
+        {
+          "text": "And you finish eating before the intro even ends.",
+          "onScreenText": "EVERY SINGLE TIME",
+          "lowpoly": {
+            "camera": "close_right",
+            "left": {
+              "expr": "smug",
+              "pose": "crossed",
+              "lookAt": "right",
+              "talking": false
+            },
+            "right": {
+              "expr": "shocked",
+              "pose": "shrug",
+              "lookAt": "camera",
+              "talking": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

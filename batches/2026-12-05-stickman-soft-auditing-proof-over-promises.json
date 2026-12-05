@@ -1,0 +1,377 @@
+{
+  "shorts": [
+    {
+      "topicKey": "stickman-soft-auditing-proof-over-promises",
+      "title": "Soft Auditing: Fake Questions That Test Your Match",
+      "description": "Soft auditing is when one fake Sunday question turns his reply into a final exam at midnight.\n\nYour brain runs hypothetical tests because a blank answer feels riskier than a made-up one. A fake emergency only proves he can perform for a fake emergency.\n\nSend this to the friend who grades replies like a final exam.\n\n#softauditing #overthinking #datingpsychology",
+      "tags": [
+        "softauditing",
+        "overthinking",
+        "datingpsychology"
+      ],
+      "visualMode": "stickman",
+      "hookOptions": [
+        "One fake Sunday question and you are grading his reply like a test.",
+        "A fake Sunday question and suddenly his reply is getting graded.",
+        "You invent a Sunday scenario and treat his answer like evidence."
+      ],
+      "selectedHook": "One fake Sunday question and you are grading his reply like a test.",
+      "durationTargetSec": 60.0,
+      "config": {
+        "voice": "am_michael",
+        "voiceSpeed": 1.04,
+        "music": "chill",
+        "musicVolume": "low",
+        "captionPosition": "bottom",
+        "captionBackgroundColor": "#e5523d",
+        "orientation": "portrait",
+        "paddingBack": 500,
+        "visualMode": "stickman"
+      },
+      "scenes": [
+        {
+          "text": "One fake Sunday question and you are grading his reply like a test.",
+          "onScreenText": "REPLY UNDER REVIEW",
+          "phoneChat": {
+            "contactName": "Jordan",
+            "subtitle": "Active now",
+            "timeLabel": "11:48 PM",
+            "theme": "dark",
+            "messages": [
+              {
+                "side": "sent",
+                "text": "Hey, hypothetical. If I needed a ride Sunday, would you?",
+                "at": 0,
+                "status": "Read 11:48 PM"
+              }
+            ],
+            "punchZoomAt": 0.58,
+            "typingDots": {
+              "startAt": 0,
+              "endAt": 0.58,
+              "vanishFlash": true
+            }
+          },
+          "sfxCues": [
+            {
+              "sfx": "typing-pop.wav",
+              "at": 0.08,
+              "volume": 0.25
+            },
+            {
+              "sfx": "thud.wav",
+              "at": 0.58,
+              "volume": 0.3
+            }
+          ]
+        },
+        {
+          "text": "He types probably with no period, so you reread it four times hunting for hidden tone, then screenshot it for evidence.",
+          "onScreenText": "NO PERIOD, NO PEACE",
+          "animation": {
+            "setting": "bedroom",
+            "motion": "pop",
+            "action": "scroll",
+            "pose": "idle",
+            "prop": "phone",
+            "accent": "#e5523d",
+            "camera": "push_in",
+            "beats": [
+              {
+                "at": 0,
+                "pose": "idle",
+                "prop": "phone",
+                "characterX": 0.48,
+                "facing": "right",
+                "camera": "wide"
+              },
+              {
+                "at": 0.35,
+                "pose": "think",
+                "prop": "phone",
+                "characterX": 0.5,
+                "facing": "right",
+                "camera": "push_in"
+              },
+              {
+                "at": 0.72,
+                "pose": "panic",
+                "prop": "phone",
+                "characterX": 0.52,
+                "facing": "right",
+                "camera": "punch_in"
+              }
+            ]
+          },
+          "sfx": "swish-1.wav"
+        },
+        {
+          "text": "Your brain hates a blank answer, so it writes a whole fake scenario and calls the damn thing research.",
+          "onScreenText": "FAKE DATA, REAL FEAR",
+          "animation": {
+            "setting": "mind",
+            "motion": "pop",
+            "action": "ruminate",
+            "pose": "explain",
+            "prop": "brain",
+            "accent": "#e6b94d",
+            "camera": "close_up",
+            "beats": [
+              {
+                "at": 0,
+                "pose": "explain",
+                "prop": "brain",
+                "characterX": 0.45,
+                "facing": "right",
+                "camera": "close_up"
+              },
+              {
+                "at": 0.42,
+                "pose": "think",
+                "prop": "loop",
+                "characterX": 0.5,
+                "facing": "right",
+                "camera": "push_in"
+              },
+              {
+                "at": 0.76,
+                "pose": "panic",
+                "prop": "clock",
+                "characterX": 0.54,
+                "facing": "left",
+                "camera": "shake"
+              }
+            ]
+          },
+          "sfx": "swish-2.wav"
+        },
+        {
+          "text": "Next test, you invent a work crisis, time exactly how fast he offers to come over, and grade his wording.",
+          "onScreenText": "RESPONSE TIME GRADED",
+          "phoneChat": {
+            "contactName": "Jordan",
+            "subtitle": "Last seen 1m ago",
+            "timeLabel": "11:52 PM",
+            "theme": "dark",
+            "messages": [
+              {
+                "side": "sent",
+                "text": "Hey, hypothetical. If I needed a ride Sunday, would you?",
+                "at": 0
+              },
+              {
+                "side": "sent",
+                "text": "New scenario. My boss lost the presentation. How fast are you coming over?",
+                "at": 0,
+                "status": "Read 11:52 PM"
+              }
+            ],
+            "draftText": "Noted. Response time acceptable.",
+            "draftAt": 0.08,
+            "draftEraseAt": 0.72
+          },
+          "sfxCues": [
+            {
+              "sfx": "typing-pop.wav",
+              "at": 0.1,
+              "volume": 0.22
+            },
+            {
+              "sfx": "thud.wav",
+              "at": 0.72,
+              "volume": 0.26
+            }
+          ]
+        },
+        {
+          "text": "By Friday, the fake emergency has a whole road trip, a sick dog, and a broken laptop, and he passes every check, so you exhale.",
+          "onScreenText": "FULL FICTIONAL LIFE",
+          "animation": {
+            "setting": "room",
+            "motion": "pop",
+            "action": "argue",
+            "pose": "point",
+            "prop": "speech",
+            "accent": "#e5523d",
+            "camera": "shake",
+            "partner": {
+              "pose": "shrug",
+              "prop": "none",
+              "characterX": 0.74,
+              "facing": "left",
+              "variant": "ghost",
+              "label": "IN YOUR HEAD"
+            },
+            "beats": [
+              {
+                "at": 0,
+                "pose": "point",
+                "prop": "speech",
+                "characterX": 0.28,
+                "facing": "right",
+                "camera": "wide"
+              },
+              {
+                "at": 0.38,
+                "pose": "panic",
+                "prop": "clock",
+                "characterX": 0.34,
+                "facing": "right",
+                "camera": "shake"
+              },
+              {
+                "at": 0.72,
+                "pose": "facepalm",
+                "prop": "phone",
+                "characterX": 0.32,
+                "facing": "right",
+                "camera": "punch_in"
+              }
+            ]
+          },
+          "sfx": "swish-3.wav"
+        },
+        {
+          "text": "This is soft auditing. Sixty four percent of singles run the test, then call it intuition.",
+          "onScreenText": "SOFT AUDITING",
+          "animation": {
+            "setting": "street",
+            "motion": "pop",
+            "action": "shrug",
+            "pose": "shrug",
+            "prop": "coffee",
+            "accent": "#22c55e",
+            "camera": "wide",
+            "partner": {
+              "pose": "idle",
+              "prop": "coffee",
+              "characterX": 0.74,
+              "facing": "left",
+              "variant": "solid",
+              "label": "HIM, ACTUALLY"
+            },
+            "beats": [
+              {
+                "at": 0,
+                "pose": "shrug",
+                "prop": "phone",
+                "characterX": 0.3,
+                "facing": "right",
+                "camera": "wide"
+              },
+              {
+                "at": 0.48,
+                "pose": "walk",
+                "prop": "none",
+                "characterX": 0.42,
+                "facing": "left",
+                "camera": "push_in"
+              },
+              {
+                "at": 0.78,
+                "pose": "celebrate",
+                "prop": "check",
+                "characterX": 0.5,
+                "facing": "right",
+                "camera": "punch_in"
+              }
+            ]
+          },
+          "sfxCues": [
+            {
+              "sfx": "notif-ding.wav",
+              "at": 0.08,
+              "volume": 0.22
+            }
+          ]
+        },
+        {
+          "text": "But a fake emergency only shows how he performs for a fake emergency, not whether he shows up Tuesday when your car actually dies at 2 a.m.",
+          "onScreenText": "TESTING THE WRONG THING",
+          "animation": {
+            "setting": "room",
+            "motion": "pop",
+            "action": "explain",
+            "pose": "explain",
+            "prop": "check",
+            "accent": "#e6b94d",
+            "camera": "push_in",
+            "beats": [
+              {
+                "at": 0,
+                "pose": "explain",
+                "prop": "check",
+                "characterX": 0.3,
+                "facing": "right",
+                "camera": "wide"
+              },
+              {
+                "at": 0.42,
+                "pose": "think",
+                "prop": "question",
+                "characterX": 0.48,
+                "facing": "left",
+                "camera": "push_in"
+              },
+              {
+                "at": 0.76,
+                "pose": "shrug",
+                "prop": "check",
+                "characterX": 0.5,
+                "facing": "right",
+                "camera": "punch_in"
+              }
+            ]
+          },
+          "sfx": "swish-1.wav"
+        },
+        {
+          "text": "Ask the real Sunday question out loud. No more rehearsals. No more grading.",
+          "onScreenText": "ASK THE REAL ONE",
+          "animation": {
+            "setting": "bedroom",
+            "motion": "pop",
+            "action": "drop",
+            "pose": "shrug",
+            "prop": "phone",
+            "accent": "#22c55e",
+            "camera": "wide",
+            "beats": [
+              {
+                "at": 0,
+                "pose": "facepalm",
+                "prop": "phone",
+                "characterX": 0.44,
+                "facing": "right",
+                "camera": "wide"
+              },
+              {
+                "at": 0.4,
+                "pose": "shrug",
+                "prop": "phone",
+                "characterX": 0.5,
+                "facing": "left",
+                "camera": "push_in"
+              },
+              {
+                "at": 0.76,
+                "pose": "celebrate",
+                "prop": "check",
+                "characterX": 0.52,
+                "facing": "right",
+                "camera": "punch_in"
+              }
+            ]
+          },
+          "sfxCues": [
+            {
+              "sfx": "pop.wav",
+              "at": 0.76,
+              "volume": 0.24
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

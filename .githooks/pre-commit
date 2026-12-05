@@ -1,0 +1,13 @@
+#!/bin/sh
+# Blocks a commit that would leave the repo failing its own checks.
+# Bypass once with: git commit --no-verify
+
+set -e
+
+if ! command -v pnpm >/dev/null 2>&1; then
+  echo "pre-commit: pnpm not found. Install pnpm, or commit with --no-verify." >&2
+  exit 1
+fi
+
+echo "pre-commit: pnpm run check"
+pnpm run check

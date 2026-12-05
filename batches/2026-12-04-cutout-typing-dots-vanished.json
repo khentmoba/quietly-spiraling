@@ -1,0 +1,102 @@
+{
+  "shorts": [
+    {
+      "topicKey": "cutout-typing-dots-vanished",
+      "title": "Why Disappearing Typing Dots Make Your Brain Spiral",
+      "description": "They typed for 14 seconds and vanished — and your nervous system called an emergency meeting.\n\nAmbiguity triggers overthinking because your brain treats unfinished texting loops like threat.\n\nSend this to the friend who watches typing bubbles like a hawk.\n\n#overthinking #textinganxiety #relationshippsychology",
+      "tags": [
+        "overthinking",
+        "texting anxiety",
+        "relationship psychology",
+        "human behavior",
+        "dating dynamics"
+      ],
+      "niche": "quietly-spiraling",
+      "visualMode": "cutout",
+      "hookOptions": [
+        "Someone types a text for 14 seconds, suddenly stops, and your brain panics.",
+        "Watching someone type a text for 14 seconds and suddenly stop breaks your brain.",
+        "Why does someone typing a text and stopping feel worse than being ignored?"
+      ],
+      "selectedHook": "Someone types a text for 14 seconds, suddenly stops, and your brain panics.",
+      "config": {
+        "voice": "chatterbox",
+        "voiceSpeed": 1,
+        "music": "funny/quirky",
+        "musicVolume": "low",
+        "captionPosition": "bottom",
+        "orientation": "portrait",
+        "paddingBack": 450,
+        "visualMode": "cutout"
+      },
+      "scenes": [
+        {
+          "text": "Someone types a text for 14 seconds, suddenly stops, and your brain panics.",
+          "onScreenText": "TYPING A TEXT... GONE",
+          "cutout": {
+            "expr": "shocked",
+            "pose": "point",
+            "prop": "clock",
+            "bgColor": "#fbf8f0",
+            "accentColor": "#e5523d"
+          }
+        },
+        {
+          "text": "You stare at the blank chat screen wondering what they just erased before sending it.",
+          "onScreenText": "WHAT DID THEY ERASE?",
+          "cutout": {
+            "expr": "panic",
+            "pose": "panic",
+            "prop": "none",
+            "bgColor": "#fbf8f0",
+            "accentColor": "#e5523d"
+          }
+        },
+        {
+          "text": "Your nervous system hates an unfinished loop, so it treats sudden silence like danger.",
+          "onScreenText": "SILENCE = DANGER",
+          "cutout": {
+            "expr": "talking",
+            "pose": "explain",
+            "prop": "clock",
+            "bgColor": "#fbf8f0",
+            "accentColor": "#e6b94d"
+          }
+        },
+        {
+          "text": "In ten seconds, you reread your last five messages looking for a hidden insult.",
+          "onScreenText": "REREADING 5 MESSAGES",
+          "cutout": {
+            "expr": "angry",
+            "pose": "point",
+            "prop": "none",
+            "bgColor": "#fbf8f0",
+            "accentColor": "#e5523d"
+          }
+        },
+        {
+          "text": "By minute two, you have invented three arguments and drafted an apology you do not owe.",
+          "onScreenText": "3 FAKE ARGUMENTS",
+          "cutout": {
+            "expr": "panic",
+            "pose": "panic",
+            "prop": "clock",
+            "bgColor": "#fbf8f0",
+            "accentColor": "#e5523d"
+          }
+        },
+        {
+          "text": "Meanwhile, they got distracted ordering coffee. Lock your phone before the next text starts your panic.",
+          "onScreenText": "LOCK YOUR PHONE",
+          "cutout": {
+            "expr": "smug",
+            "pose": "crossed",
+            "prop": "trophy",
+            "bgColor": "#fbf8f0",
+            "accentColor": "#22c55e"
+          }
+        }
+      ]
+    }
+  ]
+}

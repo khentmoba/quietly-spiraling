@@ -1,0 +1,289 @@
+{
+  "shorts": [
+    {
+      "topicKey": "stickman-one-letter-k-reply",
+      "title": "Texting Anxiety: Why a 1-Letter K Reply Ruins Your Mood",
+      "description": "You wrote a whole paragraph and got hit back with one lowercase k.\n\nDry replies trigger texting anxiety because your brain fills missing tone with worst-case rejection.\n\nSend this to the friend who screenshots every dry text for a group chat autopsy.\n\n#textinganxiety #overthinking #relationshippsychology",
+      "tags": [
+        "textinganxiety",
+        "overthinking",
+        "relationshippsychology"
+      ],
+      "hookOptions": [
+        "You send a whole paragraph and they reply with one cold letter k.",
+        "Why does getting a one-letter k reply ruin your entire damn mood?",
+        "Someone replies with just k and your brain immediately plans a breakup."
+      ],
+      "selectedHook": "You send a whole paragraph and they reply with one cold letter k.",
+      "config": {
+        "voice": "chatterbox",
+        "voiceSpeed": 1,
+        "music": "chill",
+        "musicVolume": "low",
+        "captionPosition": "bottom",
+        "captionBackgroundColor": "#e5523d",
+        "orientation": "portrait",
+        "paddingBack": 500,
+        "visualMode": "stickman"
+      },
+      "scenes": [
+        {
+          "text": "You send a whole paragraph and they reply with one cold letter k.",
+          "onScreenText": "ONE LETTER: K.",
+          "phoneChat": {
+            "contactName": "Sam",
+            "subtitle": "Active now",
+            "timeLabel": "9:14 PM",
+            "theme": "dark",
+            "messages": [
+              {
+                "side": "sent",
+                "text": "Hey sorry about earlier, I had a rough day and just wanted to check in on you.",
+                "at": 0,
+                "status": "Read 9:14 PM"
+              },
+              {
+                "side": "received",
+                "text": "k.",
+                "at": 0.25
+              }
+            ],
+            "punchZoomAt": 0.58
+          },
+          "sfxCues": [
+            {
+              "sfx": "typing-pop.wav",
+              "at": 0.08,
+              "volume": 0.25
+            },
+            {
+              "sfx": "thud.wav",
+              "at": 0.58,
+              "volume": 0.3
+            }
+          ]
+        },
+        {
+          "text": "Your stomach drops instantly like you just got served with breakup papers over text.",
+          "onScreenText": "STOMACH INSTANTLY DROPS",
+          "animation": {
+            "setting": "bedroom",
+            "motion": "pop",
+            "action": "scroll",
+            "pose": "idle",
+            "prop": "phone",
+            "accent": "#e5523d",
+            "camera": "push_in",
+            "beats": [
+              {
+                "at": 0,
+                "pose": "idle",
+                "prop": "phone",
+                "characterX": 0.48,
+                "facing": "right",
+                "camera": "wide"
+              },
+              {
+                "at": 0.35,
+                "pose": "think",
+                "prop": "phone",
+                "characterX": 0.5,
+                "facing": "right",
+                "camera": "push_in"
+              },
+              {
+                "at": 0.72,
+                "pose": "panic",
+                "prop": "phone",
+                "characterX": 0.52,
+                "facing": "right",
+                "camera": "punch_in"
+              }
+            ]
+          },
+          "sfx": "swish-1.wav"
+        },
+        {
+          "text": "Your brain cannot read tone through a screen, so it assumes dry punctuation means hidden anger.",
+          "onScreenText": "NO TONE = ANGER",
+          "animation": {
+            "setting": "mind",
+            "motion": "pop",
+            "action": "ruminate",
+            "pose": "explain",
+            "prop": "brain",
+            "accent": "#e6b94d",
+            "camera": "close_up",
+            "beats": [
+              {
+                "at": 0,
+                "pose": "explain",
+                "prop": "brain",
+                "characterX": 0.45,
+                "facing": "right",
+                "camera": "close_up"
+              },
+              {
+                "at": 0.42,
+                "pose": "think",
+                "prop": "loop",
+                "characterX": 0.5,
+                "facing": "right",
+                "camera": "push_in"
+              },
+              {
+                "at": 0.76,
+                "pose": "panic",
+                "prop": "clock",
+                "characterX": 0.54,
+                "facing": "left",
+                "camera": "shake"
+              }
+            ]
+          },
+          "sfx": "swish-2.wav"
+        },
+        {
+          "text": "In fifteen seconds, you reread your message four times and type out a panicked apology you delete.",
+          "onScreenText": "PANIC DRAFT DELETED",
+          "phoneChat": {
+            "contactName": "Sam",
+            "subtitle": "Last seen 1m ago",
+            "timeLabel": "9:15 PM",
+            "theme": "dark",
+            "messages": [
+              {
+                "side": "sent",
+                "text": "Hey sorry about earlier, I had a rough day and just wanted to check in on you.",
+                "at": 0
+              },
+              {
+                "side": "sent",
+                "text": "Hope everything is okay on your end.",
+                "at": 0,
+                "status": "Read 9:15 PM"
+              }
+            ],
+            "draftText": "Wait are you mad at me?",
+            "draftAt": 0.08,
+            "draftEraseAt": 0.72
+          },
+          "sfxCues": [
+            {
+              "sfx": "typing-pop.wav",
+              "at": 0.1,
+              "volume": 0.22
+            },
+            {
+              "sfx": "thud.wav",
+              "at": 0.72,
+              "volume": 0.26
+            }
+          ]
+        },
+        {
+          "text": "By minute three, you have built a whole damn courtroom case proving they secretly hate your guts.",
+          "onScreenText": "FAKE COURTROOM CASE",
+          "animation": {
+            "setting": "room",
+            "motion": "pop",
+            "action": "argue",
+            "pose": "point",
+            "prop": "speech",
+            "accent": "#e5523d",
+            "camera": "shake",
+            "partner": {
+              "pose": "shrug",
+              "prop": "none",
+              "characterX": 0.74,
+              "facing": "left",
+              "variant": "ghost",
+              "label": "IN YOUR HEAD"
+            },
+            "beats": [
+              {
+                "at": 0,
+                "pose": "point",
+                "prop": "speech",
+                "characterX": 0.28,
+                "facing": "right",
+                "camera": "wide"
+              },
+              {
+                "at": 0.38,
+                "pose": "panic",
+                "prop": "clock",
+                "characterX": 0.34,
+                "facing": "right",
+                "camera": "shake"
+              },
+              {
+                "at": 0.72,
+                "pose": "facepalm",
+                "prop": "phone",
+                "characterX": 0.32,
+                "facing": "right",
+                "camera": "punch_in"
+              }
+            ]
+          },
+          "sfx": "swish-3.wav"
+        },
+        {
+          "text": "Meanwhile, they were carrying groceries with one hand. Stop letting one lazy letter run your whole night.",
+          "onScreenText": "IT IS JUST A K",
+          "animation": {
+            "setting": "street",
+            "motion": "pop",
+            "action": "shrug",
+            "pose": "shrug",
+            "prop": "coffee",
+            "accent": "#22c55e",
+            "camera": "wide",
+            "partner": {
+              "pose": "idle",
+              "prop": "coffee",
+              "characterX": 0.74,
+              "facing": "left",
+              "variant": "solid",
+              "label": "THEM"
+            },
+            "beats": [
+              {
+                "at": 0,
+                "pose": "shrug",
+                "prop": "phone",
+                "characterX": 0.3,
+                "facing": "right",
+                "camera": "wide"
+              },
+              {
+                "at": 0.48,
+                "pose": "walk",
+                "prop": "none",
+                "characterX": 0.42,
+                "facing": "left",
+                "camera": "push_in"
+              },
+              {
+                "at": 0.78,
+                "pose": "celebrate",
+                "prop": "check",
+                "characterX": 0.5,
+                "facing": "right",
+                "camera": "punch_in"
+              }
+            ]
+          },
+          "sfxCues": [
+            {
+              "sfx": "notif-ding.wav",
+              "at": 0.08,
+              "volume": 0.22
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
